@@ -37,7 +37,7 @@ Run each expanded project's test suite from its case-study directory:
 python -m unittest discover -s tests -v
 ```
 
-Review the actual case-specific results and [local verification report](VERIFICATION.md). GitHub Actions is configured to run the baseline and expanded suites on pushes and pull requests; hosted execution is subject to repository availability.
+Review the actual case-specific results and [local verification report](VERIFICATION.md). [Hosted CI run 1](https://github.com/burcuucum/cybersecurity-portfolio/actions/runs/51162864158) completed successfully on both Python 3.10 and 3.12, including the baseline and expanded suites. GitHub Actions is configured to run them on pushes and pull requests.
 
 ## Foundation exercises
 Earlier materials remain available: [ISO 27001](iso27001-risk/README.md), [OT](manufacturing-ot-risk/README.md), [SOC](soc-auth-monitoring/README.md), [Incident response](incident-response/README.md), [Vulnerability management](vulnerability-management/README.md), [Cloud identity](cloud-identity-monitoring/README.md). [Previous PDF summary](Cybersecurity-Portfolio.pdf) is retained as the original exercise baseline.
