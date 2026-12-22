@@ -1,5 +1,7 @@
 # Manufacturing and OT cybersecurity risk assessment
 
+**[Open the expanded case study with new evidence and deliverables](case-study/README.md)**
+
 ## Case study at a glance
 
 **Objective:** Prioritise risks to availability, safety and quality at a fictional food processing site, and translate downtime into an illustrative business impact.

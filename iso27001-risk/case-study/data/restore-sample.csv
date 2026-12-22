@@ -1,0 +1,4 @@
+record_id,asset_id,target_hours,actual_hours,integrity_verified,result
+BK01,A03,4,5.6,yes,restored
+BK02,A02,8,6.5,yes,restored
+BK03,A09,4,3.2,no,restored

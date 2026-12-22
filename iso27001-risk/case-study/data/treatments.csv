@@ -1,0 +1,13 @@
+treatment_id,risk_id,owner,due_days,action,required_evidence,verification_criterion
+T01,R01,IT manager,14,Review privileges and remove exceptions; enforce MFA,Account review and MFA export,All sampled privileged IDs have MFA and approved review
+T02,R02,Operations manager,45,Test fallback against one scheduling outage tabletop,Exercise record and approval,Fallback completes within agreed business limit
+T03,R03,Infrastructure lead,21,Restore representative system from protected backup,Timestamped restore log,"Successful restore within 4h, data integrity verified"
+T04,R04,HR manager,30,Reconcile payroll access to job roles,Role review and signed decisions,No unexplained access; exceptions recorded
+T05,R05,Engineering manager,7,Disable expired vendor identity; time-box and supervise access,Approval and disablement record,Expired accounts disabled; current access approved
+T06,R06,IT manager,14,Resolve overdue finding or document time-limited exception,Ticket and comparable rescan,Priority finding closed with evidence or accepted exception
+T07,R07,Finance manager,45,Sample three application changes,Approved tickets and rollback tests,All sampled changes authorised and tested
+T08,R08,Security lead,30,Set retention period and verify log coverage,Retention report and retrieval test,Sample retains 90 days and can be retrieved
+T09,R09,Quality manager,30,Test reconciliation of batch records after outage,Quality-reviewed exercise record,All sample batches reconciled before release
+T10,R10,IT manager,30,Complete phishing awareness and MFA review,Training register and MFA report,All in-scope staff reviewed; overdue training assigned
+T11,R11,Facilities lead,60,Review cooling alarms and heat-response procedure,Alarm test and facilities review,Escalation route tested and availability risks reviewed
+T12,R12,Procurement lead,60,Review key supplier recovery and access obligations,Contract and supplier assurance review,Critical obligations reviewed; exceptions owned

@@ -1,0 +1,8 @@
+zone,purdue_approx,purpose,security_basis,owner
+Z4,Level 4/5,Enterprise business network,Separate enterprise from OT,IT
+ZDMZ,Boundary / 3.5,Brokered exchange and controlled support,No direct enterprise to PLC route,IT/Engineering
+Z3,Level 3,Scheduling historian protected backups,Restricted service flows; verified continuity,Operations
+Z2,Level 2,HMI engineering workstations,Approved identities/change windows,Engineering
+Z1,Level 1,Line controllers,Restricted engineering and operator functions,Controls engineer
+Z0,Level 0,Field devices,Physical process protection,Maintenance
+ZS,Separate safety zone,Safety functions,Independent safety governance; no cyber test,Safety lead

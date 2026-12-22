@@ -1,0 +1,5 @@
+inject_id,minute,scenario,proposed_decision,safety_ok,quality_ok,engineering_ok,recovery_verified
+TT01,0,Business IT ransomware suspected,Notify operations and preserve evidence,no,no,no,no
+TT02,15,Historian data missing,Hold unverified batches; assess dependencies,yes,no,yes,no
+TT03,45,Proposed restart after IT restoration,Hold; independent engineering and quality evidence outstanding,yes,no,no,no
+TT04,90,Scenario evidence reviewed in exercise,Proposed restart gate satisfied in fictional exercise only,yes,yes,yes,yes

@@ -1,0 +1,11 @@
+risk_id,asset_id,scenario,owner,current_l,current_i,target_l,target_i,rating_basis,action_id
+OT-R01,OT-A04,Unapproved software or configuration change affects packaging,Controls engineer,3,5,2,5,No actual test; change evidence assumed,OT-T01
+OT-R02,OT-A03,Ransomware crosses business/OT boundary via uncontrolled path,Engineering manager,4,5,2,5,"Segmentation proposed, not verified",OT-T02
+OT-R03,OT-A03,Supplier identity compromised and reaches maintenance service,Engineering manager,4,5,2,5,Named access described; expiry not demonstrated,OT-T03
+OT-R04,OT-A05,HMI unavailable; operators lose trusted status,Operations manager,3,5,2,5,Offline restore objective untested,OT-T04
+OT-R05,OT-A06,Trusted PLC configuration lost or corrupted,Controls engineer,3,5,1,5,Protected baseline not independently verified,OT-T05
+OT-R06,OT-A08,Unreconciled historian data impairs batch traceability,Quality manager,3,5,2,4,Manual traceability path not rehearsed,OT-T06
+OT-R07,OT-A02,Scheduling service unavailable during dispatch,Operations manager,3,4,2,3,Manual queuing assumed,OT-T07
+OT-R08,OT-A09,Backup copy inaccessible or restore does not match firmware,Engineering manager,3,5,2,5,Version and integrity checks planned,OT-T08
+OT-R09,OT-A01,Shared enterprise identity service outage interrupts support,IT manager,3,4,2,4,Local break-glass procedure not tested,OT-T09
+OT-R10,OT-A10,Unsafe restart due to conflicting recovery decisions,Safety lead,2,5,1,5,Safety approval and stop criteria mandatory,OT-T10

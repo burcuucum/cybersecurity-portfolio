@@ -1,0 +1,5 @@
+record_id,role,required,completed
+TR01,IT,yes,yes
+TR02,HR,yes,yes
+TR03,Operations,yes,no
+TR04,Quality,yes,yes

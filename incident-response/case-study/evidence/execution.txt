@@ -1,0 +1,87 @@
+Synthetic EML and PCAP specimen; actual local parsing and hashes. No Wireshark or live capture.
+Tue Dec 22 20:21:48 UTC 2026
+Python 3.12.16
+$ python scripts/analyse_evidence.py
+{
+  "scope": "Authored synthetic email and raw IPv4 packet fixture; actual parsing and hash calculation, no live capture, no malicious sample",
+  "email": {
+    "from": "Accounts Example <billing@invoice-check.example>",
+    "reply_to": "helpdesk@invoice-check.example",
+    "message_id": "<IR01@example.invalid>",
+    "authentication_results": "lab-mail.example; spf=fail smtp.mailfrom=invoice-check.example; dkim=none; dmarc=fail header.from=invoice-check.example",
+    "urls": [
+      "https://invoice-check.example/invoice/123."
+    ],
+    "attachments": [
+      {
+        "name": "invoice-note.txt",
+        "bytes": 40,
+        "sha256": "c58057ed95f0961e1122af497cd899afbc2752d649ff3ef183b4ea3fba0c055b"
+      }
+    ],
+    "message_sha256": "8398c9cdec15c221001dae9e6edc276a741a9044584923bb3de027deb9fdaf96"
+  },
+  "packet_count": 5,
+  "packets": [
+    {
+      "packet": 1,
+      "utc": "2026-12-01T10:04:03+00:00",
+      "src": "192.0.2.33",
+      "dst": "192.0.2.53",
+      "sport": 54000,
+      "dport": 53,
+      "protocol": "UDP",
+      "detail": "DNS query invoice-check.example"
+    },
+    {
+      "packet": 2,
+      "utc": "2026-12-01T10:04:03.099999+00:00",
+      "src": "192.0.2.53",
+      "dst": "192.0.2.33",
+      "sport": 53,
+      "dport": 54000,
+      "protocol": "UDP",
+      "detail": "DNS response invoice-check.example -> 203.0.113.17"
+    },
+    {
+      "packet": 3,
+      "utc": "2026-12-01T10:06:02+00:00",
+      "src": "192.0.2.33",
+      "dst": "203.0.113.17",
+      "sport": 49000,
+      "dport": 443,
+      "protocol": "TCP",
+      "detail": "SYN"
+    },
+    {
+      "packet": 4,
+      "utc": "2026-12-01T10:06:02.099999+00:00",
+      "src": "203.0.113.17",
+      "dst": "192.0.2.33",
+      "sport": 443,
+      "dport": 49000,
+      "protocol": "TCP",
+      "detail": "SYN-ACK"
+    },
+    {
+      "packet": 5,
+      "utc": "2026-12-01T10:06:02.200000+00:00",
+      "src": "192.0.2.33",
+      "dst": "203.0.113.17",
+      "sport": 49000,
+      "dport": 443,
+      "protocol": "TCP",
+      "detail": "ACK"
+    }
+  ],
+  "pcap_sha256": "c79741e9427698e25234fb977ca1e678a70b3b931635ddf7c48bc2ba7c2f5531"
+}
+$ python -m unittest discover -s tests -v
+test_email (test_evidence.EvidenceTests.test_email) ... ok
+test_packets (test_evidence.EvidenceTests.test_packets) ... ok
+test_truncation (test_evidence.EvidenceTests.test_truncation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK

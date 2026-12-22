@@ -1,0 +1,4 @@
+record_id,asset_id,required_retention_days,observed_days,retrieval_test
+L01,A08,90,30,pass
+L02,A01,90,92,pass
+L03,A05,90,92,not tested

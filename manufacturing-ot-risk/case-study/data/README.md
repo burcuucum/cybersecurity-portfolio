@@ -1,0 +1,2 @@
+# Input provenance
+The site design, sample supplier records, tabletop injects, recovery objectives and financial assumptions are original fictional exercise inputs. They are not derived from the author's employer. No OT equipment was contacted or changed. Objectives require operations, quality and safety sign-off in a real site. The scripts compute outputs from these inputs; these are actual exercise runs, not actual plant recovery or a safety validation.

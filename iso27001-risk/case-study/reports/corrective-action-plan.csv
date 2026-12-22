@@ -1,0 +1,10 @@
+finding_id,risk_id,root_cause_status,candidate_cause_to_test,action_owner,action,due_days,verification_evidence,reviewer,closure_status
+F01,R01,Unconfirmed,Account lifecycle / MFA exception process,IT manager,Require MFA; verify approved exception,14,Fresh account and MFA review,Independent reviewer (to be nominated),Open
+F02,R01,Unconfirmed,Account lifecycle / MFA exception process,IT manager,Review account and document authorisation,14,Fresh account and MFA review,Independent reviewer (to be nominated),Open
+F03,R05,Unconfirmed,Supplier offboarding / expiry workflow,Engineering manager,Revoke and verify access expiry,7,Disabled expired identity and approval trail,Independent reviewer (to be nominated),Open
+F04,R03,Unconfirmed,Restore test scheduling / integrity verification,Infrastructure lead,Investigate restore time; repeat test,21,Timed successful restore plus documented integrity check,Independent reviewer (to be nominated),Open
+F05,R09,Unconfirmed,Restore test scheduling / integrity verification,Quality manager,Verify integrity and repeat recovery check,30,Timed successful restore plus documented integrity check,Independent reviewer (to be nominated),Open
+F06,R06,Unconfirmed,Patch ownership or exception review,IT manager,Obtain remediation and rescan evidence,14,Change ticket and comparable rescan or accepted dated exception,Independent reviewer (to be nominated),Open
+F07,R08,Unconfirmed,Retention settings or retrieval-test coverage,Security lead,Confirm retention and retrieval,30,Retention export and retrieval test,Independent reviewer (to be nominated),Open
+F08,R08,Unconfirmed,Retention settings or retrieval-test coverage,Security lead,Perform and record retrieval test,30,Retention export and retrieval test,Independent reviewer (to be nominated),Open
+F09,R10,Unconfirmed,Training assignment / overdue escalation,IT manager,Assign training and verify completion,30,Updated training record,Independent reviewer (to be nominated),Open

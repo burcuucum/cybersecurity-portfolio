@@ -1,0 +1,86 @@
+Local loopback test. Own temporary service. No external targets.
+Tue Dec 22 20:19:40 UTC 2026
+Python 3.12.16
+$ python scripts/local_auth_lab.py
+{
+  "scope": "Synthetic scenario labels for actual local application events, evaluated by source; not production accuracy",
+  "events": 80,
+  "results_by_status": {
+    "success": 52,
+    "failure": 28
+  },
+  "single_account_failures": [
+    [
+      "127.0.0.2",
+      "demo01",
+      7
+    ],
+    [
+      "127.0.0.4",
+      "demo08",
+      5
+    ]
+  ],
+  "multiple_account_failures": [
+    [
+      "127.0.0.3",
+      6
+    ]
+  ],
+  "successful_after_failure": [
+    [
+      "127.0.0.2",
+      "demo01",
+      "L0068",
+      7
+    ],
+    [
+      "127.0.0.4",
+      "demo08",
+      "L0080",
+      5
+    ]
+  ],
+  "baseline_alert_sources": [
+    "127.0.0.2",
+    "127.0.0.3",
+    "127.0.0.4"
+  ],
+  "baseline_metrics": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 0,
+    "tn": 40,
+    "precision": 0.6666666666666666,
+    "recall": 1.0
+  },
+  "alternative_threshold_alert_sources": [
+    "127.0.0.2",
+    "127.0.0.3"
+  ],
+  "alternative_threshold_metrics": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "tn": 41,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "warning": "Alternative 7-failure policy is evaluated on the same tiny authored exercise, not independent validation. Do not deploy or conclude it generalises.",
+  "capture": {
+    "scope": "Own loopback HTTP service; actual local requests and application logs; no Windows/Linux OS or SIEM ingestion",
+    "captured_events": 80,
+    "log_sha256": "307eea3c927a76abc101435a83317235829cc7a4c6c10c640dc8d862442a9f18",
+    "runtime": "3.12.16",
+    "first_utc": "2026-12-22T20:19:40.308863+00:00",
+    "last_utc": "2026-12-22T20:19:40.409051+00:00"
+  }
+}
+$ python -m unittest discover -s tests -v
+test_expired_failures_excluded (test_lab.AuthLabTests.test_expired_failures_excluded) ... ok
+test_sql_grouping_and_timestamp (test_lab.AuthLabTests.test_sql_grouping_and_timestamp) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+OK

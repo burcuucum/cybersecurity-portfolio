@@ -1,0 +1,7 @@
+service_id,asset_id,service,mtpd_hours,rto_hours,rpo_hours,dependency,basis
+B01,OT-A02,Scheduling,12,8,2,OT-A01,Dispatch backlog/manual queue
+B02,OT-A05,Operator interface,4,2,0.25,OT-A06,Safety lead validation before return
+B03,OT-A06,Controller baseline,4,2,0,OT-A09,Known-good configuration; any loss requires review
+B04,OT-A08,Traceability,4,2,0.5,OT-A06,Quality cannot release unverified batches
+B05,OT-A09,Configuration store,8,4,0,,Protected golden copy
+B06,OT-A01,Identity/support service,12,6,1,,Controlled emergency access

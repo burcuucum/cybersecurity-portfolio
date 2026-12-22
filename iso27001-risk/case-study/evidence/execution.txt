@@ -1,0 +1,35 @@
+Local exercise run (fictional records)
+Tue Dec 22 20:16:54 UTC 2026
+Python 3.12.16
+
+$ python scripts/audit_exercise.py
+{
+  "risk_count": 12,
+  "current_critical": 4,
+  "current_high": 7,
+  "projected_high_or_critical": 2,
+  "soa_slots": 93,
+  "selected_applicability": 23,
+  "pending_applicability": 70,
+  "exercise_exceptions": 9,
+  "scope": "Fictional scenario records; no actual organisational conformity conclusion"
+}
+F01 AC-01 U02: Active privileged account has no MFA
+F02 AC-01 U02: Privileged review exceeds 90-day criterion
+F03 AC-02 U04: Expired vendor account remains active
+F04 BC-01 BK01: Sample restore exceeded target hours
+F05 BC-01 BK03: Successful verified restoration not evidenced
+F06 VM-01 P01: Overdue P1 finding without approved exception
+F07 LG-01 L01: Observed retention below scenario requirement
+F08 LG-01 L03: Retrieval test not evidenced
+F09 AW-01 TR03: Required awareness training incomplete
+
+$ python -m unittest discover -s tests -v
+test_expected_record_exceptions (test_audit.ExerciseTests.test_expected_record_exceptions) ... ok
+test_reference_integrity (test_audit.ExerciseTests.test_reference_integrity) ... ok
+test_remediation_not_accepted (test_audit.ExerciseTests.test_remediation_not_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

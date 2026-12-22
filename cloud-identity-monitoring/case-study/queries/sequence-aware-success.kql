@@ -1,0 +1,26 @@
+// Draft: run only against authorised SigninLogs data. Not executed in Azure.
+// Schedule every 5 minutes, inspect ingestion delay, and deduplicate by SigninId.
+// Include a 10-minute failure history for successes in the past 5 minutes.
+let End=now();
+let Start=End-15m;
+let Valid=SigninLogs
+    | where TimeGenerated between (Start .. End)
+    | project TimeGenerated, SigninId=tostring(Id), Account=tolower(UserPrincipalName),
+        IPAddress, Result=tostring(ResultType)
+    | where isnotempty(SigninId) and isnotempty(Account) and isnotempty(IPAddress);
+let Successes=Valid
+    | where Result=="0"
+    | project SuccessTime=TimeGenerated, SuccessId=SigninId, Account, IPAddress;
+let Recent=Successes | where SuccessTime > End-5m;
+let Previous=Recent
+    | join kind=leftouter (Successes | project PriorTime=SuccessTime, Account, IPAddress) on Account, IPAddress
+    | summarize PreviousSuccess=maxif(PriorTime, PriorTime<SuccessTime) by SuccessId, SuccessTime, Account, IPAddress;
+Previous
+| join kind=inner (Valid | where Result=="50126" | project FailureTime=TimeGenerated, FailureId=SigninId, Account, IPAddress)
+    on Account, IPAddress
+| where FailureTime between (SuccessTime-10m .. SuccessTime) and FailureTime < SuccessTime
+| where isnull(PreviousSuccess) or FailureTime > PreviousSuccess
+| summarize FailureTime=min(FailureTime) by SuccessId, SuccessTime, Account, IPAddress, FailureId
+| summarize FailedAttempts=count(), FirstFailure=min(FailureTime), LastFailure=max(FailureTime)
+    by SuccessId, SuccessTime, Account, IPAddress
+| where FailedAttempts >= 5

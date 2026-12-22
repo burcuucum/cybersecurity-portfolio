@@ -1,0 +1,78 @@
+{
+  "assets": 10,
+  "zones": 7,
+  "conduits": 6,
+  "risks": 10,
+  "critical_current": 2,
+  "high_current": 8,
+  "bia_services": 6,
+  "decisions": [
+    {
+      "inject_id": "TT01",
+      "minute": 0,
+      "exercise_gate": "HOLD"
+    },
+    {
+      "inject_id": "TT02",
+      "minute": 15,
+      "exercise_gate": "HOLD"
+    },
+    {
+      "inject_id": "TT03",
+      "minute": 45,
+      "exercise_gate": "HOLD"
+    },
+    {
+      "inject_id": "TT04",
+      "minute": 90,
+      "exercise_gate": "PROPOSED APPROVAL"
+    }
+  ],
+  "vendor_results": [
+    {
+      "request_id": "VA01",
+      "exceptions": ""
+    },
+    {
+      "request_id": "VA02",
+      "exceptions": "late revocation; session review missing"
+    },
+    {
+      "request_id": "VA03",
+      "exceptions": "not named; not approved; session review missing"
+    }
+  ],
+  "impact": [
+    {
+      "hours": 1,
+      "units_not_recovered": 1200,
+      "illustrative_contribution_loss_gbp": 360.0
+    },
+    {
+      "hours": 4,
+      "units_not_recovered": 4800,
+      "illustrative_contribution_loss_gbp": 1440.0
+    },
+    {
+      "hours": 8,
+      "units_not_recovered": 9600,
+      "illustrative_contribution_loss_gbp": 2880.0
+    },
+    {
+      "hours": 24,
+      "units_not_recovered": 28800,
+      "illustrative_contribution_loss_gbp": 8640.0
+    }
+  ],
+  "input_sha256": {
+    "assets.csv": "9088e7fdf0f1edf251e3bd4575cde72221df95caeb68c6aa33c5c5748db58c6c",
+    "bia.csv": "d5f9eca2cf6a646a5c99b36aef94835335acdb6225ac7bbdad940dc04d5f5aa8",
+    "conduits.csv": "e106c0a51fcee8ef795ded8afd4baf2263a604a5b5aaee8c117564ba3e6a8b74",
+    "risks.csv": "9e497cfe5f6f3625a47b9b4046f2f0c7874a1967cb07251f60c8215199a1daa8",
+    "roadmap.csv": "916459bd6fd03de86950658ed13992582e0086214a1810d9d492d3118a435606",
+    "tabletop-decisions.csv": "8f4545423e18223021c38da0020eada32f2e641cb186fabb3cbe09392ceb99ab",
+    "vendor-access-sample.csv": "a4d6778691acc079e41d6df8fec08fa043c3681ee3c82e654a253d0b0d30ee17",
+    "zones.csv": "75863e6feff0630560f488ec750fa78f4772793e2da8855d02b3e95ff1e9a269"
+  },
+  "scope": "Fictional inputs; no operational controls or safety functions were tested."
+}

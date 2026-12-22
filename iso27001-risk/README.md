@@ -1,5 +1,7 @@
 # Information security risk assessment
 
+**[Open the expanded case study with new evidence and deliverables](case-study/README.md)**
+
 ## Case study at a glance
 
 **Objective:** Build a traceable risk assessment and treatment package for a fictional UK manufacturer.

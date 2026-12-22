@@ -1,5 +1,7 @@
 # SOC authentication monitoring lab
 
+**[Open the expanded case study with new evidence and deliverables](case-study/README.md)**
+
 ## Case study at a glance
 
 **Objective:** Analyse authentication activity, identify suspicious patterns and create evidence-linked alerts for a SOC analyst.

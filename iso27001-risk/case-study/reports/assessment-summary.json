@@ -1,0 +1,22 @@
+{
+  "risk_count": 12,
+  "current_critical": 4,
+  "current_high": 7,
+  "projected_high_or_critical": 2,
+  "soa_slots": 93,
+  "selected_applicability": 23,
+  "pending_applicability": 70,
+  "exercise_exceptions": 9,
+  "input_sha256": {
+    "access-sample.csv": "29d1d926880d6f562afaa6b983b7bf95bfb0baa7a478d008b23cc84f7385dd70",
+    "assets.csv": "3d4db9cca3dc5b2f5861082cc5765981a568ceaf2f31bcecbc5929cd9a8211eb",
+    "log-sample.csv": "a8a2e7a5410821f66975d29bb7230d297e10e0257dd199dccea5341662edeac3",
+    "patch-sample.csv": "54f332c388558f4f66e50c95fc9803f74f402c428223947f74b50b245a7db004",
+    "restore-sample.csv": "5e44f002c3cf7a73ffb8c81a8e450ef9ccf2eff9e3a2c126a68bb28f8675d9ce",
+    "risks.csv": "2fadd4d846061f9ab8ea008f12ad5e1780e214da52ead408484d90ebf3498d12",
+    "soa-working-register.csv": "4bf6064682402366e321e22e5cc0455dd158a68c615c4eb4860325da84b24494",
+    "training-sample.csv": "27576a6f6fa4509b61a72003cd34311aa7cbb4ccd40863e6647614670fcba991",
+    "treatments.csv": "47217133e815510aa2e51a980b37460b47a51677ce6ec2b1337e1f7168dcfa4b"
+  },
+  "scope": "Fictional scenario records; no actual organisational conformity conclusion"
+}

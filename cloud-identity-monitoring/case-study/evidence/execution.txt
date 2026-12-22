@@ -1,0 +1,74 @@
+Offline sequence reference only. No Sentinel tenant or KQL engine.
+Tue Dec 22 20:22:28 UTC 2026
+Python 3.12.16
+$ python scripts/sequence_reference.py
+{
+  "scope": "Offline Python reference, synthetic records. KQL syntax and execution not validated in Sentinel.",
+  "fixed_end_utc": "2026-12-01T12:15:00+00:00",
+  "checks": [
+    {
+      "case": "five followed by success",
+      "expected_alerts": 1,
+      "actual_alerts": 1,
+      "matches": [
+        {
+          "success_id": "s1",
+          "account": "a@example.invalid",
+          "ip": "192.0.2.10",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "case": "second success must not reuse failures",
+      "expected_alerts": 1,
+      "actual_alerts": 1,
+      "matches": [
+        {
+          "success_id": "s1",
+          "account": "a@example.invalid",
+          "ip": "192.0.2.10",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "case": "different IP not correlated",
+      "expected_alerts": 0,
+      "actual_alerts": 0,
+      "matches": []
+    },
+    {
+      "case": "different error excluded",
+      "expected_alerts": 0,
+      "actual_alerts": 0,
+      "matches": []
+    },
+    {
+      "case": "duplicates do not inflate",
+      "expected_alerts": 0,
+      "actual_alerts": 0,
+      "matches": []
+    },
+    {
+      "case": "previous success resets sequence",
+      "expected_alerts": 0,
+      "actual_alerts": 0,
+      "matches": []
+    },
+    {
+      "case": "success outside schedule",
+      "expected_alerts": 0,
+      "actual_alerts": 0,
+      "matches": []
+    }
+  ]
+}
+$ python -m unittest discover -s tests -v
+test_conflicting_identifier (test_sequence.SequenceTests.test_conflicting_identifier) ... ok
+test_reference_cases (test_sequence.SequenceTests.test_reference_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK

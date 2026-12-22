@@ -1,0 +1,8 @@
+# Business impact and recovery
+Business impact is not confined to lost output: food safety, batch integrity, dispatch, overtime, scrap and reputation all matter. The finance example assumes 1,200 saleable units/hour at £0.30 contribution per unit with no catch-up production. It excludes fixed costs, scrap, overtime, penalties and insurance. The workbook also permits a separate catch-up fraction, recovery cost and scrap cost to illustrate assumptions explicitly. Do not quote it as real revenue or financial loss.
+
+The BIA proposes maximum tolerable period of disruption (MTPD), recovery time objective (RTO) and recovery point objective (RPO) per service, based on the scenario. An RPO of zero for the approved PLC baseline means no loss of authorised configuration is acceptable; it is not a guarantee of a zero-loss backup service. RTO values below MTPD reserve a recovery validation margin. Dependencies, including the configuration store, may require sequencing or parallel recovery.
+
+Response: preserve evidence; confirm safety status; protect traceability; coordinate isolation with engineering and operations; only approved personnel decide safe shutdown or restart; verify backup provenance and versions offline; require quality reconciliation and engineering/safety approval before actual return to service. No live PLC, safety interlock or controller may be scanned or altered in this exercise.
+
+Tabletop injects deliberately demonstrate why restored IT alone is not approval to restart. The assessment script verifies that the proposed decision gate stays closed until all four fictional approvals are satisfied. A tabletop pass is not a demonstrated physical recovery. Review supplier access expiry and overdue revocation in the same exercise.

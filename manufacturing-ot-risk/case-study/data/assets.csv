@@ -1,0 +1,11 @@
+asset_id,device_service,zone,owner,dependency,impact,recovery_evidence
+OT-A01,Business identity,Z4,IT,Directory authentication,High,Identity restore test
+OT-A02,Production scheduler,Z3,Operations,ERP and batch plan,High,Manual queue and tested recovery
+OT-A03,OT jump service,ZDMZ,Engineering,Remote support approvals,High,Access logs and backup
+OT-A04,Engineering workstation,Z2,Controls engineer,Signed configuration repository,Critical,Offline golden image verification
+OT-A05,Line HMI,Z2,Operations,PLC status and approved recipes,Critical,Validated operator display test
+OT-A06,Line PLC,Z1,Controls engineer,"HMI, approved control configuration",Critical,Offline version/restore comparison
+OT-A07,Sensors / actuators,Z0,Maintenance,Process control,Critical,Safe functional check by authorised staff
+OT-A08,Historian,Z3,Quality,PLC telemetry through approved broker,High,Reconciled batch records
+OT-A09,Protected configuration store,Z3,Engineering,Protected offline copy,Critical,Restore test with engineering approval
+OT-A10,Independent safety system,ZS,Safety lead,Safety sensors and interlocks,Critical,Safety lifecycle verification (outside cyber test)

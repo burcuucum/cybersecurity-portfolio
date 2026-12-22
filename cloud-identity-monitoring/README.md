@@ -1,5 +1,7 @@
 # Cloud identity monitoring — Sentinel KQL exercise
 
+**[Open the expanded case study with new evidence and deliverables](case-study/README.md)**
+
 ## Case study at a glance
 
 **Objective:** Design cloud sign-in analytics that flag repeated credential failures, multi-account failures and a suspicious success after failures.

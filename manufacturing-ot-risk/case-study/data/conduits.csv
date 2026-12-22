@@ -1,0 +1,7 @@
+id,from_zone,to_zone,purpose,direction_policy,verification,approval_owner
+C01,Z4,ZDMZ,Approved scheduling exchange,"Broker only, deny direct OT",Confirm intended app flow and review denied paths,IT
+C02,ZDMZ,Z3,Approved transfer and telemetry exchange,Allow named services only,Review firewall rule and service owner evidence,IT/Engineering
+C03,Z3,Z2,Recipe and status exchange,Controlled application path,Review approved flow and quality dependencies,Engineering
+C04,Z2,Z1,Operator and approved engineering access,No unapproved programming; time-bound changes,Offline configuration validation only,Controls engineer
+C05,Z1,Z0,Process signals,Purpose-specific field network,Authorised functional/safety validation,Maintenance
+C06,ZDMZ,Z2,Vendor support through authorised intermediary,"JIT approval, named session, monitoring",Review simulated access ticket; never direct PLC,Engineering

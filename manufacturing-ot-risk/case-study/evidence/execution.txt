@@ -1,0 +1,84 @@
+Local exercise run (fictional records)
+Tue Dec 22 20:16:54 UTC 2026
+Python 3.12.16
+
+$ python scripts/assess_ot.py
+{
+  "assets": 10,
+  "zones": 7,
+  "conduits": 6,
+  "risks": 10,
+  "critical_current": 2,
+  "high_current": 8,
+  "bia_services": 6,
+  "decisions": [
+    {
+      "inject_id": "TT01",
+      "minute": 0,
+      "exercise_gate": "HOLD"
+    },
+    {
+      "inject_id": "TT02",
+      "minute": 15,
+      "exercise_gate": "HOLD"
+    },
+    {
+      "inject_id": "TT03",
+      "minute": 45,
+      "exercise_gate": "HOLD"
+    },
+    {
+      "inject_id": "TT04",
+      "minute": 90,
+      "exercise_gate": "PROPOSED APPROVAL"
+    }
+  ],
+  "vendor_results": [
+    {
+      "request_id": "VA01",
+      "exceptions": ""
+    },
+    {
+      "request_id": "VA02",
+      "exceptions": "late revocation; session review missing"
+    },
+    {
+      "request_id": "VA03",
+      "exceptions": "not named; not approved; session review missing"
+    }
+  ],
+  "impact": [
+    {
+      "hours": 1,
+      "units_not_recovered": 1200,
+      "illustrative_contribution_loss_gbp": 360.0
+    },
+    {
+      "hours": 4,
+      "units_not_recovered": 4800,
+      "illustrative_contribution_loss_gbp": 1440.0
+    },
+    {
+      "hours": 8,
+      "units_not_recovered": 9600,
+      "illustrative_contribution_loss_gbp": 2880.0
+    },
+    {
+      "hours": 24,
+      "units_not_recovered": 28800,
+      "illustrative_contribution_loss_gbp": 8640.0
+    }
+  ],
+  "scope": "Fictional inputs; no operational controls or safety functions were tested."
+}
+
+$ python -m unittest discover -s tests -v
+test_catchup_and_costs (test_assess.OTTests.test_catchup_and_costs) ... ok
+test_cross_references (test_assess.OTTests.test_cross_references) ... ok
+test_hold_until_all_approved (test_assess.OTTests.test_hold_until_all_approved) ... ok
+test_vendor_exception (test_assess.OTTests.test_vendor_exception) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.003s
+
+OK

@@ -1,0 +1,174 @@
+{
+  "127.0.0.21": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.22": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.23": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.24": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.25": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.26": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.27": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.28": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.29": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.30": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.31": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.32": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.33": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.34": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.35": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.36": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.37": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.38": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.39": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.40": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.41": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.42": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.43": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.44": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.45": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.46": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.47": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.48": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.49": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.50": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.51": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.52": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.53": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.54": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.55": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.56": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.57": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.58": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.59": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.60": {
+    "scenario": "normal",
+    "expected_escalate": false
+  },
+  "127.0.0.2": {
+    "scenario": "repeated failure then success (exercise)",
+    "expected_escalate": true
+  },
+  "127.0.0.3": {
+    "scenario": "multi-account failures (exercise)",
+    "expected_escalate": true
+  },
+  "127.0.0.4": {
+    "scenario": "legitimate repeated typo (exercise)",
+    "expected_escalate": false
+  }
+}

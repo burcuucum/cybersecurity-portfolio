@@ -1,0 +1,3 @@
+# Scenario inputs
+All sample records are deliberately authored for a fictional food manufacturer. The access, restore, patch, logging and training records are exercise inputs, **not** screenshots or exports from an actual company. The assessment script evaluates those inputs and records actual reproducible test output. Do not upload employer data or treat any result as an accredited audit.
+SoA includes 93 identifier slots (23 selected, 70 pending). Descriptions are original working notes, not standard text. Obtain the licensed standard and review all requirements before a real SoA can be approved.

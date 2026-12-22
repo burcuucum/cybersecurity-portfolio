@@ -1,0 +1,4 @@
+type,value,evidence,confidence
+domain,invoice-check.example,EML URL; PCAP packets 1–2,"High fixture linkage, not threat intel"
+IP,203.0.113.17,PCAP packets 2–5,High fixture linkage; documentation address
+SHA-256,c58057ed95f0961e1122af497cd899afbc2752d649ff3ef183b4ea3fba0c055b,Harmless attachment parsed from EML,Hash verified; not malware

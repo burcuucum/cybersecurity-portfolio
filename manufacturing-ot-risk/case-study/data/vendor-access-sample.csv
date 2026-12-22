@@ -1,0 +1,4 @@
+request_id,role,named_account,approved,end_hour,revoked_hour,session_review
+VA01,Vendor A,yes,yes,12,12,yes
+VA02,Vendor B,yes,yes,16,19,no
+VA03,Vendor C,no,no,13,13,no

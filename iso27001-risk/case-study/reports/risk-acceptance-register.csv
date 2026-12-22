@@ -1,0 +1,13 @@
+risk_id,current_score,target_score,decision_status,approval_required,expiry_date,evidence_received
+R01,20,10,Pending; not accepted,Leadership,,No real organisation evidence
+R02,15,8,Pending; not accepted,Leadership,,No real organisation evidence
+R03,20,8,Pending; not accepted,Leadership,,No real organisation evidence
+R04,12,8,Pending; not accepted,Leadership,,No real organisation evidence
+R05,20,10,Pending; not accepted,Leadership,,No real organisation evidence
+R06,16,8,Pending; not accepted,Leadership,,No real organisation evidence
+R07,12,8,Pending; not accepted,Leadership,,No real organisation evidence
+R08,12,6,Pending; not accepted,Leadership,,No real organisation evidence
+R09,15,5,Pending; not accepted,Leadership,,No real organisation evidence
+R10,12,8,Pending; not accepted,Leadership,,No real organisation evidence
+R11,8,4,Pending; not accepted,Owner and ISMS lead,,No real organisation evidence
+R12,12,8,Pending; not accepted,Leadership,,No real organisation evidence

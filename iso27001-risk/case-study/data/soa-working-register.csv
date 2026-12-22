@@ -1,0 +1,94 @@
+control_id,working_description,applicability,implementation_status,risk_ids,evidence_needed,rationale,approval
+A.5.1,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.2,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.3,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.4,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.5,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.6,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.7,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.8,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.9,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.10,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.11,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.12,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.13,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.14,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.15,Access rules,Yes,"Designed, evidence incomplete",R01 R04,Account/role review records,Risk linkage and scenario design,Unapproved
+A.5.16,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.17,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.18,Permission lifecycle,Yes,Partial,R04,Joiner/mover/leaver sample,Risk linkage and scenario design,Unapproved
+A.5.19,Supplier relationships,Yes,Partial,R05 R12,Supplier register and assurance,Risk linkage and scenario design,Unapproved
+A.5.20,Supplier agreement requirements,Yes,Not verified,R12,Contract security terms,Risk linkage and scenario design,Unapproved
+A.5.21,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.22,Supplier service review,Yes,Gap,R05 R12,Periodic review and access expiry,Risk linkage and scenario design,Unapproved
+A.5.23,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.24,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.25,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.26,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.27,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.28,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.29,Information protection during disruption,Yes,Partial,R02 R09,Continuity scenario and actions,Risk linkage and scenario design,Unapproved
+A.5.30,ICT recovery readiness,Yes,Gap,R02 R03 R09,Restore and tabletop evidence,Risk linkage and scenario design,Unapproved
+A.5.31,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.32,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.33,Business record protection,Yes,Not verified,R07,Order and change records,Risk linkage and scenario design,Unapproved
+A.5.34,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.35,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.36,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.5.37,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.6.1,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.6.2,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.6.3,Staff awareness,Yes,Partial,R10,Training roster,Risk linkage and scenario design,Unapproved
+A.6.4,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.6.5,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.6.6,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.6.7,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.6.8,Event reporting,Yes,"Designed, evidence incomplete",R10,Reporting channel and drill,Risk linkage and scenario design,Unapproved
+A.7.1,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.7.2,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.7.3,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.7.4,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.7.5,Environmental hazards,Yes,Partial,R11,Facilities assessment and alarm log,Risk linkage and scenario design,Unapproved
+A.7.6,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.7.7,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.7.8,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.7.9,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.7.10,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.7.11,Supporting utilities,Yes,Partial,R11,Power/cooling continuity test,Risk linkage and scenario design,Unapproved
+A.7.12,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.7.13,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.7.14,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.1,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.2,Privileged permissions,Yes,Gap,R01 R05,Privileged review and approvals,Risk linkage and scenario design,Unapproved
+A.8.3,Access restriction,Yes,Partial,R04,Payroll permissions sample,Risk linkage and scenario design,Unapproved
+A.8.4,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.5,Strong authentication,Yes,Gap,R01 R10,MFA coverage evidence,Risk linkage and scenario design,Unapproved
+A.8.6,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.7,Malware protection,Yes,Not verified,R06,Endpoint protection report,Risk linkage and scenario design,Unapproved
+A.8.8,Vulnerability process,Yes,Gap,R06,Patch tracker and rescan,Risk linkage and scenario design,Unapproved
+A.8.9,Configuration baselines,Yes,Partial,R06,Approved endpoint baseline,Risk linkage and scenario design,Unapproved
+A.8.10,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.11,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.12,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.13,Recovery copies,Yes,Gap,R02 R03 R09,Restore evidence and retention,Risk linkage and scenario design,Unapproved
+A.8.14,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.15,Security event records,Yes,Gap,R08,Retention sample and retrieval,Risk linkage and scenario design,Unapproved
+A.8.16,Activity monitoring,Yes,Not verified,R08,Alert review evidence,Risk linkage and scenario design,Unapproved
+A.8.17,Time alignment,Yes,Not verified,R08,NTP and clock comparison,Risk linkage and scenario design,Unapproved
+A.8.18,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.19,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.20,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.21,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.22,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.23,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.24,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.25,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.26,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.27,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.28,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.29,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.30,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.31,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.32,Controlled change,Yes,Not verified,R07,Change approvals and testing,Risk linkage and scenario design,Unapproved
+A.8.33,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved
+A.8.34,Pending licensed-standard review,Undecided,Not assessed,,Scope and requirement review,No determination made,Unapproved

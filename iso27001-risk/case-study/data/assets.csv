@@ -1,0 +1,13 @@
+asset_id,asset,owner,category,confidentiality,integrity,availability,dependency
+A01,Directory and MFA,IT manager,Identity,H,H,H,All staff and service access
+A02,Production scheduling,Operations manager,Availability,M,H,H,Packaging schedule and dispatch
+A03,Backup repository,Infrastructure lead,Recovery,H,H,H,"Recovery of identity, ERP and files"
+A04,Payroll and HR,HR manager,Personal data,H,H,M,Payroll and employment records
+A05,Supplier access gateway,Engineering manager,Remote access,H,H,H,Vendor support; no safety controller change
+A06,Managed endpoints,IT manager,Endpoint,H,H,M,Office and engineering support
+A07,ERP and order data,Finance manager,Business application,H,H,H,Orders and supplier invoices
+A08,Security log archive,Security lead,Monitoring,H,H,M,Security and access records
+A09,Quality traceability,Quality manager,Production support,H,H,H,Batch traceability and release records
+A10,Email service,IT manager,Communication,H,H,H,Staff and supplier communication
+A11,Server room,Facilities lead,Physical asset,M,H,H,Core network and servers
+A12,Supplier processing service,Procurement lead,External service,H,H,M,Supplier contracts and service dependencies

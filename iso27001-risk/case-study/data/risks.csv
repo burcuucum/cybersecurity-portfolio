@@ -1,0 +1,13 @@
+risk_id,asset_id,scenario,owner,inherent_l,inherent_i,current_l,current_i,target_l,target_i,rating_basis,control_refs,treatment_id
+R01,A01,Unreviewed privileged account permits account misuse,IT manager,4,5,4,5,2,5,No recent review; sampled privileged MFA gap,A.5.15 A.8.2 A.8.5,T01
+R02,A02,Ransomware disrupts scheduling and dispatch,Operations manager,4,5,3,5,2,4,Manual fallback documented but untested,A.5.29 A.5.30 A.8.13,T02
+R03,A03,Unsuccessful restore exceeds recovery objective,Infrastructure lead,4,5,4,5,2,4,Last sampled restore exceeded target,A.8.13 A.5.30,T03
+R04,A04,Excess permissions disclose payroll records,HR manager,4,4,3,4,2,4,Role access exists; evidence incomplete,A.5.15 A.5.18 A.8.3,T04
+R05,A05,Stale vendor access enables unauthorised support session,Engineering manager,4,5,4,5,2,5,Sampled expired account remains active,A.5.19 A.5.22 A.8.2,T05
+R06,A06,Outdated endpoint package exposes staff device,IT manager,4,4,4,4,2,4,One sampled high-priority finding overdue,A.8.8 A.8.7 A.8.9,T06
+R07,A07,Unverified change affects order integrity,Finance manager,3,4,3,4,2,4,Change records assumed but no sample supplied,A.8.32 A.5.33,T07
+R08,A08,Incomplete log retention delays investigation,Security lead,4,4,3,4,2,3,Retention target not met in sample,A.8.15 A.8.16 A.8.17,T08
+R09,A09,Lost traceability prevents verified product release,Quality manager,3,5,3,5,1,5,Procedure exists; recovery exercise absent,A.5.29 A.5.30 A.8.13,T09
+R10,A10,Phishing leads to unauthorised email access,IT manager,4,4,3,4,2,4,Awareness sample incomplete; MFA partial,A.6.3 A.6.8 A.8.5,T10
+R11,A11,Heat event interrupts server availability,Facilities lead,3,4,2,4,1,4,Cooling monitoring assumed; escalation untested,A.7.5 A.7.11,T11
+R12,A12,Supplier outage or weak assurance exposes information,Procurement lead,3,4,3,4,2,4,Supplier review evidence not supplied,A.5.19 A.5.20 A.5.22,T12

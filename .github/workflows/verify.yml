@@ -1,0 +1,28 @@
+name: Verify portfolio exercises
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run baseline suites
+        run: |
+          (cd soc-auth-monitoring && python -B -m unittest discover -s tests -v)
+          (cd incident-response && python -B -m unittest -v)
+          (cd vulnerability-management && python -B -m unittest -v)
+          (cd iso27001-risk && python -B validate.py)
+      - name: Run expanded case-study suites
+        run: |
+          for p in iso27001-risk manufacturing-ot-risk soc-auth-monitoring incident-response vulnerability-management cloud-identity-monitoring; do
+            (cd "$p/case-study" && python -B -m unittest discover -s tests -v)
+          done

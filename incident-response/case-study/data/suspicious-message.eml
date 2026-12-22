@@ -1,0 +1,21 @@
+From: Accounts Example <billing@invoice-check.example>
+To: Training User <a.reed@example.invalid>
+Reply-To: helpdesk@invoice-check.example
+Date: Tue, 1 Dec 2026 10:02:00 +0000
+Message-ID: <IR01@example.invalid>
+Subject: Fictional invoice review (training specimen)
+Authentication-Results: lab-mail.example; spf=fail smtp.mailfrom=invoice-check.example; dkim=none; dmarc=fail header.from=invoice-check.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="case-lab-boundary"
+
+--case-lab-boundary
+Content-Type: text/plain; charset=utf-8
+
+This is a harmless authored training specimen. The example URL is https://invoice-check.example/invoice/123. Do not visit. It is a reserved documentation hostname.
+--case-lab-boundary
+Content-Type: text/plain; name="invoice-note.txt"
+Content-Disposition: attachment; filename="invoice-note.txt"
+Content-Transfer-Encoding: base64
+
+VGhpcyBpcyBhIGhhcm1sZXNzIHRyYWluaW5nIGF0dGFjaG1lbnQuCg==
+--case-lab-boundary--

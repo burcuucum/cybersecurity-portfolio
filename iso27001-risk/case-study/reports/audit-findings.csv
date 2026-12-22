@@ -1,0 +1,10 @@
+finding_id,test,record_id,source,observation,risk_id,owner,proposed_action,due_days,status
+F01,AC-01,U02,access-sample.csv,Active privileged account has no MFA,R01,IT manager,Require MFA; verify approved exception,14,Open; verification pending
+F02,AC-01,U02,access-sample.csv,Privileged review exceeds 90-day criterion,R01,IT manager,Review account and document authorisation,14,Open; verification pending
+F03,AC-02,U04,access-sample.csv,Expired vendor account remains active,R05,Engineering manager,Revoke and verify access expiry,7,Open; verification pending
+F04,BC-01,BK01,restore-sample.csv,Sample restore exceeded target hours,R03,Infrastructure lead,Investigate restore time; repeat test,21,Open; verification pending
+F05,BC-01,BK03,restore-sample.csv,Successful verified restoration not evidenced,R09,Quality manager,Verify integrity and repeat recovery check,30,Open; verification pending
+F06,VM-01,P01,patch-sample.csv,Overdue P1 finding without approved exception,R06,IT manager,Obtain remediation and rescan evidence,14,Open; verification pending
+F07,LG-01,L01,log-sample.csv,Observed retention below scenario requirement,R08,Security lead,Confirm retention and retrieval,30,Open; verification pending
+F08,LG-01,L03,log-sample.csv,Retrieval test not evidenced,R08,Security lead,Perform and record retrieval test,30,Open; verification pending
+F09,AW-01,TR03,training-sample.csv,Required awareness training incomplete,R10,IT manager,Assign training and verify completion,30,Open; verification pending

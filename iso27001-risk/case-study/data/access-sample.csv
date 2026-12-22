@@ -1,0 +1,7 @@
+record_id,role,privileged,mfa,review_age_days,active,vendor,expiry_elapsed_days
+U01,IT administrator,yes,yes,30,yes,no,0
+U02,Service administrator,yes,no,110,yes,no,0
+U03,Payroll clerk,no,yes,45,yes,no,0
+U04,Vendor support,yes,yes,21,yes,yes,12
+U05,Vendor assessor,no,yes,12,no,yes,33
+U06,Quality reviewer,no,yes,26,yes,no,0

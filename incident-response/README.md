@@ -1,5 +1,7 @@
 # Incident response: suspicious email and endpoint activity
 
+**[Open the expanded case study with new evidence and deliverables](case-study/README.md)**
+
 ## Case study at a glance
 
 **Objective:** Reconstruct a suspected phishing-related incident, separate relevant evidence from unrelated activity and recommend proportionate containment and investigation.

@@ -1,0 +1,11 @@
+action_id,risk_id,owner,due_days,action,verification
+OT-T01,OT-R01,Controls engineer,30,Document approved baseline and change control,Offline version verification
+OT-T02,OT-R02,Engineering manager,14,"Agree zones, paths and firewall rule review",Approved diagram and deny-path test in authorised lab
+OT-T03,OT-R03,Engineering manager,7,Review vendor approvals and expire access,Access register and session review
+OT-T04,OT-R04,Operations manager,30,Rehearse HMI restore in isolated test,Operator confirms status and safe procedure
+OT-T05,OT-R05,Controls engineer,30,Compare protected PLC version to golden baseline,Offline integrity check only
+OT-T06,OT-R06,Quality manager,21,Exercise batch traceability fallback,Reconcile sample batches before mock release
+OT-T07,OT-R07,Operations manager,45,Trial manual scheduling fallback,Tabletop queue and dispatch agreement
+OT-T08,OT-R08,Engineering manager,21,Verify protected backups and restoration,Document test on isolated representative platform
+OT-T09,OT-R09,IT manager,45,Agree emergency identity procedure,Controlled lab login and review records
+OT-T10,OT-R10,Safety lead,7,Approve safe restart decision gate,Safety and quality joint sign-off; no live test
