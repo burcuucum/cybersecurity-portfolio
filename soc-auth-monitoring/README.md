@@ -1,5 +1,27 @@
 # SOC authentication monitoring lab
 
+## Case study at a glance
+
+**Objective:** Analyse authentication activity, identify suspicious patterns and create evidence-linked alerts for a SOC analyst.
+
+**Tools and skills:** Python 3 · JSONL authentication fixtures · four detection rules · unittest
+
+**Outcome:** 29 events → 6 alerts (2 high, 4 medium); 13 automated tests passed.
+
+![Soc Auth Monitoring — results from the offline exercise](evidence/results-dashboard.png)
+
+*The dashboard below is generated directly from the detector output. It is not a Wazuh or Splunk screenshot.*
+
+[View the actual local execution log](evidence/execution.txt)
+
+## Investigation and assessment approach
+
+Normalize the fixture events, order them by timestamp, apply rolling thresholds, inspect the resulting alerts and correlate each alert with its supporting event IDs.
+
+[Detector source](detect.py) · [Sample events](data/auth-events.jsonl) · [Alerts (JSON)](reports/alerts.json) · [Analyst triage](reports/triage.md)
+
+## Project details
+
 ## Scope
 
 Build and test a small detection pipeline for Windows-style and Linux-style authentication events. It looks for repeated failures, distributed account targeting, a success after repeated failures and privileged group additions. The input is normalized synthetic JSONL, not raw Windows Event Log or Linux journal output.

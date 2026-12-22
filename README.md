@@ -6,14 +6,27 @@ Practical security case studies covering SOC monitoring, incident response, vuln
 
 ## Projects at a glance
 
-| Project | Result | Main skills |
-| --- | --- | --- |
-| [SOC authentication monitoring](#1-soc-authentication-monitoring) | 29 events → 6 alerts; 13 tests passed | Python, log analysis, detection and triage |
-| [Incident response investigation](#2-incident-response-investigation) | 7 relevant records correlated; incident report | DNS, firewall, endpoint, timeline |
-| [Vulnerability management](#3-vulnerability-management) | 6 findings → 3 on follow-up; 5 tests passed | CVSS-based prioritisation, remediation tracking |
-| [ISO 27001 risk assessment](#4-iso-27001-risk-assessment) | 6 assets, 6 risks and 6 treatment actions | Risk assessment, ISMS, control evidence |
-| [Cloud identity monitoring](#5-cloud-identity-monitoring) | 3 KQL designs and 3 offline result checks | Microsoft Sentinel query design, identity telemetry |
-| [Manufacturing OT security](#6-manufacturing-ot-security) | 6 OT risks and 4 downtime scenarios | IT/OT segmentation, recovery, business impact |
+Open any case study to see its visual results, methodology, execution log and supporting files.
+
+| Project | Result | Main skills | Visual evidence |
+| --- | --- | --- | --- |
+| [SOC authentication monitoring](soc-auth-monitoring/README.md) | 29 events → 6 alerts; 13 tests passed | Python, log analysis, detection and triage | [View results](soc-auth-monitoring/evidence/results-dashboard.png) |
+| [Incident response investigation](incident-response/README.md) | 7 relevant records correlated; incident report | DNS, firewall, endpoint, timeline | [View results](incident-response/evidence/results-dashboard.png) |
+| [Vulnerability management](vulnerability-management/README.md) | 6 findings → 3 on follow-up; 5 tests passed | CVSS-based prioritisation, remediation tracking | [View results](vulnerability-management/evidence/results-dashboard.png) |
+| [ISO 27001 risk assessment](iso27001-risk/README.md) | 6 assets, 6 risks and 6 treatment actions | Risk assessment, ISMS, control evidence | [View results](iso27001-risk/evidence/results-dashboard.png) |
+| [Cloud identity monitoring](cloud-identity-monitoring/README.md) | 3 KQL designs and 3 offline result checks | Microsoft Sentinel query design, identity telemetry | [View results](cloud-identity-monitoring/evidence/results-dashboard.png) |
+| [Manufacturing OT security](manufacturing-ot-risk/README.md) | 6 OT risks and 4 downtime scenarios | IT/OT segmentation, recovery, business impact | [View results](manufacturing-ot-risk/evidence/results-dashboard.png) |
+
+### Editable risk assessment workbooks
+
+- [ISO 27001 risk assessment (Excel)](iso27001-risk/ISO27001-Risk-Assessment.xlsx) — asset inventory, risk register, scoring matrix, treatment plan and selected controls.
+- [Manufacturing OT risk assessment (Excel)](manufacturing-ot-risk/Manufacturing-OT-Risk-Assessment.xlsx) — operational risk register, matrix, downtime calculator and assurance controls.
+
+### Example: SOC detection results
+
+![SOC authentication detection results](soc-auth-monitoring/evidence/results-dashboard.png)
+
+The visual evidence is produced from the exercises’ actual local outputs. It does not depict a deployed security product.
 
 All scenarios and datasets are fictional. The technical exercises use runnable local scripts, not production telemetry. The cloud KQL queries and Wazuh deployment have not been executed in a live environment.
 

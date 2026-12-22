@@ -1,5 +1,27 @@
 # Cloud identity monitoring — Sentinel KQL exercise
 
+## Case study at a glance
+
+**Objective:** Design cloud sign-in analytics that flag repeated credential failures, multi-account failures and a suspicious success after failures.
+
+**Tools and skills:** Microsoft Sentinel KQL (draft) · Entra ID sign-in schema · Python · CSV fixtures
+
+**Outcome:** 3 candidate queries; 3 offline Python reference checks passed.
+
+![Cloud Identity Monitoring — results from the offline exercise](evidence/results-dashboard.png)
+
+*The dashboard shows expected results calculated in Python. No live Azure or Microsoft Sentinel query execution is claimed.*
+
+[View the actual local execution log](evidence/execution.txt)
+
+## Investigation and assessment approach
+
+Choose the relevant SigninLogs fields, define credential-failure thresholds and time windows, draft the KQL and independently calculate expected results from synthetic sign-ins.
+
+[Query files](queries/) · [Fixture sign-ins](data/signins.csv) · [Expected results](reports/expected-results.json) · [Reference checker](offline_check.py)
+
+## Project details
+
 Three candidate analytics queries for Entra ID sign-in telemetry:
 - [Repeated credential failures](queries/failed-signins.kql)
 - [Multi-account failures](queries/multi-account-failures.kql)

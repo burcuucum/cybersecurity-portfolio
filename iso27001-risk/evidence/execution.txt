@@ -1,0 +1,8 @@
+Recorded UTC: 2026-12-22T19:48:02+00:00
+Runtime: Python 3.12.16 (Linux)
+Source: local execution with fictional fixtures; no live platform or production telemetry.
+
+$ python validate.py
+Checked 6 risks, 6 assets and 6 treatment actions.
+Exit code: 0
+
