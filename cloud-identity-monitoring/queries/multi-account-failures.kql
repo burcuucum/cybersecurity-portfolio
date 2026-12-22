@@ -1,0 +1,9 @@
+// Failed credential sign-ins from one source across multiple accounts.
+SigninLogs
+| where TimeGenerated >= ago(10m)
+| where tostring(ResultType) == "50126"
+| summarize FailedAttempts=count(), Accounts=make_set(UserPrincipalName, 100),
+    FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated) by IPAddress
+| extend AccountCount=array_length(Accounts)
+| where AccountCount >= 4
+| order by AccountCount desc

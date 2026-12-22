@@ -1,0 +1,7 @@
+asset_id,name,owner,confidentiality,integrity,availability
+A01,Identity service,IT manager,High,High,High
+A02,Production scheduling system,Operations manager,Medium,High,High
+A03,Backup repository,IT manager,High,High,High
+A04,Payroll platform,HR manager,High,High,Medium
+A05,Vendor remote access gateway,Engineering manager,High,High,High
+A06,Staff endpoints,IT manager,High,Medium,Medium

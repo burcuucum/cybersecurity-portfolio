@@ -1,0 +1,9 @@
+timestamp,event_id,source,host,user,event,indicator,detail
+2026-12-01T10:02:00Z,IR01,email-gateway,mail01,a.reed,mail_delivered,invoice-check.example,External sender; authentication result fail
+2026-12-01T10:04:00Z,IR02,proxy,WS-03,a.reed,url_requested,invoice-check.example,HTTP request observed
+2026-12-01T10:04:03Z,IR03,dns,WS-03,a.reed,dns_resolved,invoice-check.example,Documentation IP 203.0.113.17
+2026-12-01T10:05:11Z,IR04,endpoint,WS-03,a.reed,process_started,invoice-viewer.exe,Unfamiliar process name; parent browser; no binary collected
+2026-12-01T10:06:02Z,IR05,firewall,WS-03,a.reed,outbound_allowed,203.0.113.17,Repeated TCP connection; content not recorded
+2026-12-01T10:07:15Z,IR06,endpoint,WS-03,a.reed,security_alert,invoice-viewer.exe,Unrecognised process initiated network activity
+2026-12-01T10:08:44Z,IR07,firewall,WS-18,b.lewis,outbound_allowed,192.0.2.15,Unrelated destination
+2026-12-01T10:10:02Z,IR08,helpdesk,WS-03,a.reed,user_report,invoice-check.example,User reported suspicious message

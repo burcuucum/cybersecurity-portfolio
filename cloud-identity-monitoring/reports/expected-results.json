@@ -1,0 +1,22 @@
+{
+  "failed_signins": [
+    {
+      "ip": "198.51.100.10",
+      "user": "r.singh@example.invalid",
+      "count": 5
+    }
+  ],
+  "multi_account": [
+    {
+      "ip": "203.0.113.8",
+      "distinct_accounts": 4
+    }
+  ],
+  "success_after_failures": [
+    {
+      "ip": "198.51.100.10",
+      "user": "r.singh@example.invalid",
+      "failures": 5
+    }
+  ]
+}

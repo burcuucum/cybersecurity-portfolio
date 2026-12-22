@@ -1,0 +1,16 @@
+// Match sign-ins in a single ten-minute investigation window.
+// Require same account and IP. Use an ordered comparison to exclude later failures.
+let attempts = SigninLogs
+    | where TimeGenerated >= ago(10m)
+    | project TimeGenerated, IPAddress, UserPrincipalName, Result=tostring(ResultType);
+let failures = attempts
+    | where Result == "50126"
+    | project FailureTime=TimeGenerated, IPAddress, UserPrincipalName;
+attempts
+| where Result == "0"
+| project SuccessTime=TimeGenerated, IPAddress, UserPrincipalName
+| join kind=inner failures on IPAddress, UserPrincipalName
+| where FailureTime < SuccessTime
+| summarize FailedAttempts=count(), FirstFailure=min(FailureTime)
+    by SuccessTime, IPAddress, UserPrincipalName
+| where FailedAttempts >= 5

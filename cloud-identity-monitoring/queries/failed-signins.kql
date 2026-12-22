@@ -1,0 +1,9 @@
+// Run in a Sentinel workspace receiving Microsoft Entra ID sign-in logs.
+// Scheduled analytics: evaluate a ten-minute window using the workspace's current time.
+SigninLogs
+| where TimeGenerated >= ago(10m)
+| where tostring(ResultType) == "50126"
+| summarize FailedAttempts=count(), FirstSeen=min(TimeGenerated),
+    LastSeen=max(TimeGenerated) by IPAddress, UserPrincipalName
+| where FailedAttempts >= 5
+| order by FailedAttempts desc

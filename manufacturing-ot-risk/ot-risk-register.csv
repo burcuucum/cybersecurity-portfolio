@@ -1,0 +1,7 @@
+id,asset,scenario,likelihood,impact,score,owner,proposed_treatment
+OT01,Engineering workstation,Unauthorised or compromised software affects production,3,5,15,Engineering manager,Approved software change control and backup
+OT02,IT/OT boundary,Office ransomware propagates toward production network,4,5,20,IT and engineering managers,Controlled segmentation and monitored authorised connections
+OT03,Supplier access,Compromised supplier identity reaches OT environment,4,5,20,Engineering manager,Time limited named access and supervised sessions
+OT04,HMI,Loss of operator visibility interrupts safe operations,3,5,15,Operations manager,Test recovery process and approved degraded operating procedure
+OT05,PLC configuration,Loss of trusted configuration during recovery,3,5,15,Controls engineer,Maintain protected versioned backups and verify restore offline
+OT06,Production historian,Incomplete records disrupt traceability,3,4,12,Quality manager,Integrity checks and protected backup

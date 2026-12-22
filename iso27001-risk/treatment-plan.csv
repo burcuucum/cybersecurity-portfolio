@@ -1,0 +1,7 @@
+risk_id,action,owner,target_days,evidence,acceptance_criteria
+R01,Review MFA and privileged access,IT manager,30,Identity policy and access review,All privileged roles individually reviewed and exceptions approved
+R02,Create continuity plan for scheduling outage,Operations manager,45,Tabletop exercise notes,Recovery objectives agreed and manual fallback tested
+R03,Maintain protected backup copies and test restoration,IT manager,30,Restore test report,Representative critical service restored within approved objective
+R04,Review payroll access by role,HR manager,30,Access review record,Only approved roles retain access
+R05,Time-bound named supplier accounts and review gateway logs,Engineering manager,30,Access register and change ticket,Supplier access approved logged and revoked when no longer required
+R06,Implement risk-based patch tracking,IT manager,45,Patch dashboard and exception register,High-priority findings tracked against agreed SLAs

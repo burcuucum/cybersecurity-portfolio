@@ -1,0 +1,14 @@
+TimeGenerated,UserPrincipalName,IPAddress,ResultType
+2026-12-01T12:01:00Z,r.singh@example.invalid,198.51.100.10,50126
+2026-12-01T12:01:30Z,r.singh@example.invalid,198.51.100.10,50126
+2026-12-01T12:02:00Z,r.singh@example.invalid,198.51.100.10,50126
+2026-12-01T12:02:30Z,r.singh@example.invalid,198.51.100.10,50126
+2026-12-01T12:03:00Z,r.singh@example.invalid,198.51.100.10,50126
+2026-12-01T12:04:10Z,r.singh@example.invalid,198.51.100.10,0
+2026-12-01T12:04:40Z,t.rose@example.invalid,203.0.113.8,50126
+2026-12-01T12:05:00Z,d.ali@example.invalid,203.0.113.8,50126
+2026-12-01T12:05:20Z,s.jones@example.invalid,203.0.113.8,50126
+2026-12-01T12:05:40Z,f.ng@example.invalid,203.0.113.8,50126
+2026-12-01T12:06:30Z,j.tan@example.invalid,192.0.2.9,0
+2026-12-01T12:06:40Z,r.singh@example.invalid,192.0.2.9,0
+2026-12-01T12:07:00Z,r.singh@example.invalid,198.51.100.10,50076

@@ -1,0 +1,129 @@
+[
+  {
+    "rule_id": "AUTH-001",
+    "severity": "medium",
+    "title": "Repeated authentication failures against one account",
+    "timestamp": "2026-12-01T09:03:00+00:00",
+    "host": "WS-12",
+    "user": "m.patel",
+    "source_ip": "198.51.100.24",
+    "group": [
+      "198.51.100.24",
+      "WS-12",
+      "m.patel"
+    ],
+    "evidence_ids": [
+      "E004",
+      "E005",
+      "E006",
+      "E007",
+      "E008"
+    ],
+    "event_count": 5
+  },
+  {
+    "rule_id": "AUTH-003",
+    "severity": "high",
+    "title": "Successful login following repeated failures",
+    "timestamp": "2026-12-01T09:04:00+00:00",
+    "host": "WS-12",
+    "user": "m.patel",
+    "source_ip": "198.51.100.24",
+    "group": [
+      "198.51.100.24",
+      "WS-12",
+      "m.patel"
+    ],
+    "evidence_ids": [
+      "E004",
+      "E005",
+      "E006",
+      "E007",
+      "E008",
+      "E009",
+      "E010"
+    ],
+    "event_count": 7
+  },
+  {
+    "rule_id": "AUTH-004",
+    "severity": "medium",
+    "title": "Privileged group membership addition",
+    "timestamp": "2026-12-01T09:04:20+00:00",
+    "host": "WS-20",
+    "user": "admin.ops",
+    "source_ip": "192.0.2.25",
+    "group": [
+      "WS-20",
+      "admin.ops"
+    ],
+    "evidence_ids": [
+      "E011"
+    ],
+    "event_count": 1
+  },
+  {
+    "rule_id": "AUTH-002",
+    "severity": "medium",
+    "title": "Authentication failures across multiple accounts",
+    "timestamp": "2026-12-01T09:12:15+00:00",
+    "host": "LINUX-01",
+    "user": "svc_build",
+    "source_ip": "203.0.113.42",
+    "group": [
+      "203.0.113.42"
+    ],
+    "evidence_ids": [
+      "E012",
+      "E013",
+      "E014",
+      "E015"
+    ],
+    "event_count": 4
+  },
+  {
+    "rule_id": "AUTH-001",
+    "severity": "medium",
+    "title": "Repeated authentication failures against one account",
+    "timestamp": "2026-12-01T09:32:20+00:00",
+    "host": "WS-07",
+    "user": "j.wilson",
+    "source_ip": "192.0.2.18",
+    "group": [
+      "192.0.2.18",
+      "WS-07",
+      "j.wilson"
+    ],
+    "evidence_ids": [
+      "E018",
+      "E019",
+      "E020",
+      "E021",
+      "E022"
+    ],
+    "event_count": 5
+  },
+  {
+    "rule_id": "AUTH-003",
+    "severity": "high",
+    "title": "Successful login following repeated failures",
+    "timestamp": "2026-12-01T09:33:10+00:00",
+    "host": "WS-07",
+    "user": "j.wilson",
+    "source_ip": "192.0.2.18",
+    "group": [
+      "192.0.2.18",
+      "WS-07",
+      "j.wilson"
+    ],
+    "evidence_ids": [
+      "E018",
+      "E019",
+      "E020",
+      "E021",
+      "E022",
+      "E023"
+    ],
+    "event_count": 6
+  }
+]

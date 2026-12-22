@@ -1,0 +1,6 @@
+control,owner,verification_evidence,caution
+IT/OT segmentation,IT and engineering,Approved network diagram firewall review and documented flows,Validate in non-production before change
+Vendor access,Engineering,Named access approvals review log and revocation record,No permanent unattended access without risk acceptance
+Configuration backup,Controls engineer,Version history integrity check and offline restore test,Do not restore to running equipment without approval
+Asset inventory,Engineering,Approved inventory with criticality and support status,Passive discovery preferred where active probing is unsafe
+Incident escalation,Operations,Tabletop results contact list and handover record,Safety and product integrity take priority

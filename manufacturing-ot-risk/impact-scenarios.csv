@@ -1,0 +1,5 @@
+downtime_hours,units_not_produced,illustrative_lost_contribution_gbp
+1,1200,360.0
+4,4800,1440.0
+8,9600,2880.0
+24,28800,8640.0

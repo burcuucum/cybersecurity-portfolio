@@ -1,0 +1,7 @@
+control_theme,applicable,rationale,related_risks,current_state,required_evidence
+Identity and access management,Yes,Identity compromise and inappropriate access,R01 R04 R05,Partial,Access policy MFA review and access approval records
+Backup and recovery,Yes,Production and business systems need recoverability,R02 R03,Partial,Restore test and backup retention records
+Supplier security,Yes,Third parties require remote access,R05,Gap,Contracts access register and supplier review
+Vulnerability management,Yes,Endpoints and applications need managed updates,R06,Partial,Scan and patch evidence
+Incident handling,Yes,Ransomware risk requires agreed response process,R01 R02 R05,Gap,Response plan and exercise results
+Physical security,Yes,Manufacturing site has controlled premises,R02 R03,Not assessed,Site access policy and visitor records

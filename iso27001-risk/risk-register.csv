@@ -1,0 +1,7 @@
+risk_id,asset_id,scenario,owner,likelihood,impact,inherent_score,treatment,target_likelihood,target_impact,target_residual_score,status
+R01,A01,Account compromise from weak identity controls,IT manager,4,5,20,Reduce,2,5,10,Proposed
+R02,A02,Loss of production scheduling during ransomware event,Operations manager,3,5,15,Reduce,2,4,8,Proposed
+R03,A03,Backups unavailable or not restorable,IT manager,3,5,15,Reduce,2,3,6,Proposed
+R04,A04,Unauthorised payroll data access,HR manager,3,4,12,Reduce,2,4,8,Proposed
+R05,A05,Compromise of supplier remote access,Engineering manager,4,5,20,Reduce,2,5,10,Proposed
+R06,A06,Unpatched endpoint used for initial access,IT manager,4,4,16,Reduce,2,4,8,Proposed

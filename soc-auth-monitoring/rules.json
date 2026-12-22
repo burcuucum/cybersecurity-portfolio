@@ -1,0 +1,6 @@
+{
+  "AUTH-001": {"title": "Repeated authentication failures against one account", "severity": "medium", "threshold": 5, "window_seconds": 300},
+  "AUTH-002": {"title": "Authentication failures across multiple accounts", "severity": "medium", "threshold": 4, "window_seconds": 600},
+  "AUTH-003": {"title": "Successful login following repeated failures", "severity": "high", "threshold": 5, "window_seconds": 600},
+  "AUTH-004": {"title": "Privileged group membership addition", "severity": "medium"}
+}
