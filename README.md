@@ -1,8 +1,8 @@
 # Cybersecurity and risk portfolio
 
-Six reproducible case studies covering information security governance, operational technology, security monitoring, incident response, vulnerability management and cloud identity. The work connects a manufacturing context to practical security decisions and entry-level analyst skills.
+I hold CompTIA A+ and I’m studying for CySA+. I built these six projects to practise investigating security events and assessing IT risk. Each case explains where the evidence came from, what I found and what I still need to test.
 
-**[Executive portfolio brief (PDF)](Cybersecurity-Case-Studies.pdf)** · [Evidence and platform completion plan](PLATFORM-EVIDENCE-PLAN.md)
+[Read the case studies (PDF)](Cybersecurity-Case-Studies.pdf) · [Check the test results](VERIFICATION.md)
 
 ## Featured case studies
 | Case | Evidence / outcome | Main deliverable |
@@ -26,7 +26,7 @@ The OT study uses hypothetical food production, a conceptual topology, recovery 
 ## Technical lab
 ![Local authentication monitoring results](soc-auth-monitoring/case-study/evidence/results.png)
 
-The SOC and web-hardening tests run against self-owned, ephemeral loopback services. Their logs and HTTP response metadata are actual exercise output. The incident specimen is synthetic, and its email/packet parsing and hashes are genuine computation. Sentinel queries are drafts; no Windows, SIEM, Nessus or live packet capture execution is implied. See [remaining real-platform evidence](PLATFORM-EVIDENCE-PLAN.md).
+The SOC and web-hardening tests run against self-owned, ephemeral loopback services. Their logs and HTTP response metadata are actual exercise output. The incident specimen is synthetic, and its email/packet parsing and hashes are genuine computation. Sentinel queries are drafts; no Windows, SIEM, Nessus or live packet capture execution is implied.
 
 ## Reproduce
 Python 3.10+ is sufficient for the case-study scripts and tests. Each expanded case includes the command, actual transcript, evidence source, findings and limitations. The script tools/render_case_study_results.py reproduces charts (matplotlib and Pillow optional for rendering). Charts and workbook views are explicitly not screenshots of security products.
@@ -40,4 +40,4 @@ python -m unittest discover -s tests -v
 Review the actual case-specific results and [local verification report](VERIFICATION.md). [Hosted CI run 1](https://github.com/burcuucum/cybersecurity-portfolio/actions/runs/51162864158) completed successfully on both Python 3.10 and 3.12, including the baseline and expanded suites. GitHub Actions is configured to run them on pushes and pull requests.
 
 ## Foundation exercises
-Earlier materials remain available: [ISO 27001](iso27001-risk/README.md), [OT](manufacturing-ot-risk/README.md), [SOC](soc-auth-monitoring/README.md), [Incident response](incident-response/README.md), [Vulnerability management](vulnerability-management/README.md), [Cloud identity](cloud-identity-monitoring/README.md). [Previous PDF summary](Cybersecurity-Portfolio.pdf) is retained as the original exercise baseline.
+Earlier materials remain available: [ISO 27001](iso27001-risk/README.md), [OT](manufacturing-ot-risk/README.md), [SOC](soc-auth-monitoring/README.md), [Incident response](incident-response/README.md), [Vulnerability management](vulnerability-management/README.md), [Cloud identity](cloud-identity-monitoring/README.md). [Previous PDF summary](Cybersecurity-Portfolio.pdf).

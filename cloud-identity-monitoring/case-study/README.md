@@ -17,5 +17,3 @@ python -m unittest discover -s tests -v
 The query uses a 15-minute input interval, 5-minute success schedule and 10-minute prior-failure window. It must be tested against actual schema/types (including unique sign-in ID), duplicate and simultaneous-time behaviour, ingestion lag and query expenses in an authorised tenant. Confirm intended event IDs and timestamps; implement deduplication, entity mapping, suppression and review false positives before enabling any alert. The Python reference is not a KQL runtime. No real account or tenant information is in this repository.
 
 Reference: [SigninLogs schema](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/signinlogs), [KQL common tasks for Sentinel](https://learn.microsoft.com/en-us/kusto/query/tutorials/common-tasks-microsoft-sentinel?view=microsoft-sentinel).
-
-[Platform evidence plan](../../PLATFORM-EVIDENCE-PLAN.md).

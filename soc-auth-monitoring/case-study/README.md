@@ -37,4 +37,4 @@ python -m unittest discover -s tests -v
 
 The HTTP server binds only 127.0.0.1 and sends requests exclusively to itself. All accounts and passwords are disposable; no password values are logged. The data is original and contains no external dataset. Timing and hash can change on each actual run. Compare the stable scenario counts, not bytes.
 
-**Next:** obtain actual Windows/Linux authentication logs only from an authorised lab; verify ingestion, field mapping, false-positive controls and scheduled rules in an approved SIEM. See [platform evidence plan](../../PLATFORM-EVIDENCE-PLAN.md).
+The exercise covers local HTTP events. I have yet to test field mapping and false positives with operating system logs in a SIEM.

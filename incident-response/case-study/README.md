@@ -25,4 +25,4 @@ python scripts/analyse_evidence.py
 python -m unittest discover -s tests -v
 ```
 
-The minimal binary parser supports only this classic raw IPv4 PCAP format; it is not a replacement for Wireshark. Open the downloaded specimen in Wireshark or use an authorised lab capture; inspect DNS and TCP details and record your own screenshots. Documentation domains/addresses must not be submitted as actionable threat intelligence. [Evidence plan](../../PLATFORM-EVIDENCE-PLAN.md).
+The minimal binary parser supports only this classic raw IPv4 PCAP format; it is not a replacement for Wireshark. The specimen can be opened in Wireshark to inspect DNS and TCP fields. Documentation domains/addresses must not be submitted as actionable threat intelligence.
