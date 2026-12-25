@@ -1,0 +1,6 @@
+frame.number,frame.time_relative,dns.qry.name,dns.a,tcp.flags,tcp.len
+1,0.000000000,invoice-check.example,,,
+2,0.099999000,invoice-check.example,203.0.113.17,,
+3,119.000000000,,,0x0002,0
+4,119.099999000,,,0x0012,0
+5,119.200000000,,,0x0010,0

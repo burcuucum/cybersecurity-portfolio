@@ -1,0 +1,8 @@
+Scenario,Expected,Observed,Passed
+baseline,1,1,true
+boundary,0,0,true
+duplicate,0,0,true
+other_code,0,0,true
+other_ip,0,0,true
+repeat,1,1,true
+reset,0,0,true

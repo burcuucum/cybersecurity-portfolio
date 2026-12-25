@@ -1,6 +1,16 @@
-# Cloud identity: sequence-aware detection draft
+# Cloud identity monitoring with Azure Data Explorer
 
-The earlier success-after-failures investigation query can count old failures again when there are multiple successes in one window. This follow-on proposes a sequence-aware design: a previous success closes its own attempt sequence; later successful sign-ins should not re-use earlier failures.
+Could two successful sign-ins reuse the same failures? I compared KQL results with a Python reference to check when the count resets.
+
+## What I tested in Azure Data Explorer
+
+I ran [seven synthetic scenarios](../../cloud/validate.kql) in a live Azure Data Explorer database. All seven counts matched the Python reference. The second success did not trigger a second alert. The separate SigninLogs query below remains a draft.
+
+![Azure Data Explorer results grid with seven passing tests](../../cloud/adx-results.jpg)
+
+[Reproduce the comparison](../../cloud/README.md) · [Result rows](../../cloud/adx-results.csv) · [Python check](../../cloud/compare.py)
+
+## Original offline exercise
 
 ![Reference scenario results](evidence/results.png)
 

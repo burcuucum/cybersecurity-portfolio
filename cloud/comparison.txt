@@ -1,0 +1,9 @@
+baseline matched 1
+boundary matched 0
+duplicate matched 0
+other_code matched 0
+other_ip matched 0
+repeat matched 1
+reset matched 0
+Matched scenarios 7
+Total alerts 2

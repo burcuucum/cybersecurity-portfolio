@@ -1,10 +1,32 @@
-# Evidence-led incident investigation: email and network specimen
+# Investigating a suspicious invoice
+
+I used Python to extract indicators from a synthetic email and TShark to check whether a matching DNS lookup led to a connection.
+
+## What the five frames show
+
+I checked the synthetic PCAP with TShark. The SYN appeared 119 seconds after the DNS request. The three TCP frames carried zero bytes of application data. I could establish the handshake, but I could not tell whether anyone opened a page. I would check the browser or proxy records for the same time before escalating a claim of data transfer.
+
+```mermaid
+sequenceDiagram
+    participant C as Test client
+    participant D as DNS resolver
+    participant S as Example server
+    C->>D: 1 · DNS request
+    D-->>C: 2 · DNS answer
+    C->>S: 3 · SYN
+    S-->>C: 4 · SYN-ACK
+    C->>S: 5 · ACK
+```
+
+Run `sh check-packets.sh` from this directory and compare [the TShark fields](evidence/tshark.csv). The [live ICMP capture](../../network/README.md) is a separate exercise involving only my Mac and Ubuntu VM.
+
+## Scenario
 
 An employee receives a suspicious invoice message. Assess candidate indicators and uncertainty using a harmless original .eml and a small authored binary PCAP fixture, alongside the earlier [scenario timeline](../reports/incident-report.md).
 
 ![Packet sequence from actual parser output](evidence/results.png)
 
-**Result:** parsed message headers and calculated its SHA-256 and attachment SHA-256; decoded five packets, including a DNS query/response and TCP handshake to a documentation address. Correlated the reserved hostname and address in the specimen to the scenario. A handshake is not evidence of payload transfer, malware execution or exfiltration. The packet fixture was generated, not captured from a live network. Raw capture permission was unavailable in this runtime. No malware, URL visitation or VirusTotal uploads occurred.
+The email and packet file are synthetic. I calculated the message and attachment hashes and checked the packet sequence without opening any links. The [live network test](../../network/README.md) used different traffic.
 
 ## Investigation
 | Observation | Interpretation | Next evidence |

@@ -1,0 +1,28 @@
+// Fixed, synthetic test cases from the portfolio. No ingestion or persistent changes.
+let Cases = datatable(Scenario:string, Expected:long)
+["baseline",1,"repeat",1,"other_ip",0,"other_code",0,"duplicate",0,"reset",0,"boundary",0];
+let Failures = Cases
+| mv-expand N=dynamic([5,6,7,8,9]) to typeof(long)
+| extend Minute=iff(Scenario=="duplicate" and N==9,5,N)
+| project Scenario, Minute, EventId=strcat("f",Minute), Source="A", Code=iff(Scenario=="other_code" and N==9,"50074","50126");
+let Events = union Failures,
+(Cases | project Scenario, Minute=iff(Scenario=="boundary",10,11), EventId="s1", Source=iff(Scenario=="other_ip","B","A"), Code="0"),
+(datatable(Scenario:string, Minute:long, EventId:string, Source:string, Code:string)
+["repeat",12,"s2","A","0","reset",9,"early","A","0","reset",10,"late","A","50126"])
+| where not(Scenario=="reset" and EventId=="f9")
+| distinct Scenario, Minute, EventId, Source, Code;
+let Successes = Events | where Code=="0" | project Scenario, Source, SuccessId=EventId, SuccessMinute=Minute;
+let Alerts = Successes
+| where SuccessMinute > 10 and SuccessMinute <= 15
+| join kind=inner (Successes | project Scenario, Source, Earlier=SuccessMinute) on Scenario, Source
+| summarize Previous=maxif(Earlier, Earlier < SuccessMinute) by Scenario, Source, SuccessId, SuccessMinute
+| join kind=inner (Events | where Code=="50126") on Scenario, Source
+| where Minute >= SuccessMinute-10 and Minute < SuccessMinute and (isnull(Previous) or Minute > Previous)
+| summarize Attempts=count() by Scenario, SuccessId
+| where Attempts >= 5
+| summarize Observed=count() by Scenario;
+Cases
+| join kind=leftouter Alerts on Scenario
+| project Scenario, Expected, Observed=coalesce(Observed,0)
+| extend Passed=Expected==Observed
+| order by Scenario asc

@@ -1,13 +1,15 @@
-# Authentication monitoring: owned HTTP laboratory
+# Triaging sign-in alerts in a local lab
 
-A small loopback-only service accepts sign-ins from disposable test accounts; the lab executes genuine HTTP requests and captures the service's own authentication log. It demonstrates evidence-based detection and tuning through SQLite, without requiring Wazuh, Splunk or an Azure tenant.
+I wanted to see which failed sign-ins warranted investigation. I sent HTTP requests to a local Python service and used SQLite to compare the alerts with labelled test scenarios.
+
+[Follow the timeline and Ubuntu SSH check](../../monitoring/README.md). I used the application log to review the alerts below. In a separate test, matching the source port on the Mac and Ubuntu helped me distinguish a connection closing from a failed password attempt.
 
 ![Actual lab results](evidence/results.png)
 
 ## Outcome
 80 genuine local requests (52 successful, 28 denied), 43 source scenarios. A five-failure threshold and multi-account check identified three candidate sources; two were labelled escalation scenarios and one a legitimate typo in the authored exercise. At source level this yields 2 TP, 1 FP, 0 FN and 40 TN. Precision 67% and recall 100% describe this labelled, small, same-run sample only.
 
-The seven-failure alternative suppresses this specific typo, but would miss other legitimate escalation cases involving five failures. Its apparent improvement is not independent validation. A better analyst would enrich with identity, device context, MFA and account-owner verification rather than blindly raise the threshold.
+Raising the threshold to seven removed the false positive in this sample. It could also miss a shorter sequence. I would check the device, MFA result and account holder’s activity before changing the rule.
 
 ## Architecture and rules
 ```mermaid
@@ -24,7 +26,7 @@ flowchart LR
 | Multi-account failures | ≥4 distinct accounts, one source | [T1110.003](https://attack.mitre.org/techniques/T1110/003/) candidate |
 | Success after failures | Same account and source with preceding failures | [T1078](https://attack.mitre.org/techniques/T1078/) investigation hypothesis only |
 
-No actual malicious credential activity, Windows Event Logs, Linux journal events or real SIEM utilisation is claimed. Events were authored by the temporary application, not drawn from employer data. The SQL success check is an investigation window rather than a production sequence detector; the cloud exercise separately implements sequence reset.
+The SQL check groups events within a time window. The [Azure exercise](../../cloud/README.md) tests a separate rule that resets the count after a success.
 
 ## Evidence
 - [Actual JSONL log](evidence/application-auth.jsonl) · [Ground truth scenarios](evidence/scenario-labels.json) · [JSON SQL findings and log hash](reports/detection-assessment.json)

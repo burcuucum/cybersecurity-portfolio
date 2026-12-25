@@ -1,10 +1,16 @@
-# ISMS implementation planning and internal audit exercise
+# ISO 27001 risk and audit exercise
 
-A fictional one-site UK food packager needs a repeatable security risk process and a way to challenge control effectiveness. The first priority is not certification: it is obtaining reliable evidence of identity reviews, vendor expiry, restore capability and patch performance.
+Can a fictional packaging site demonstrate that its controls work? I used Python to check sample records and Excel to compare the risks, proposed treatments and evidence.
+
+I found that one sample restore exceeded its target by 96 minutes. Another finished on time but lacked an integrity check. [Review the evidence and decisions](../../assurance/README.md).
+
+![Current and projected counts for twelve exercise risks](../../assurance/iso27001-risk.svg)
+
+Each cell counts risks with the same likelihood and impact. Target ratings are estimates.
 
 ![Risk bands and working control coverage](evidence/results.png)
 
-**Result:** 12 assets and risks assessed; 4 critical and 7 high current estimates. Nine exceptions were identified by running six defined sample checks. The target register would leave two high risks; no target score is achieved or accepted. The SoA working register has 93 identifier slots, of which 23 have an initial applicability rationale and 70 remain undecided. It is **not** a completed or approved Statement of Applicability.
+Of the 12 risks, four were rated critical and seven high. Six checks raised nine exceptions. The projected ratings leave two high risks. The working Statement of Applicability (SoA) records initial reasoning for 23 entries. The remaining 70 are undecided and none has formal approval.
 
 ## Working documents
 - [Editable ISMS audit workbook](ISMS-Audit-Workbook.xlsx), including dashboard, risk register, actions, SoA, audit exceptions and assets.

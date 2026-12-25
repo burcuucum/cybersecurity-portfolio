@@ -1,0 +1,10 @@
+iso27001-risk 12
+manufacturing-ot-risk 10
+BK01 1.6 hours vs target, integrity verified yes
+BK02 -1.5 hours vs target, integrity verified yes
+BK03 -0.8 hours vs target, integrity verified no
+B01 depends on B06 headroom (h) 2.0
+B02 depends on B03 headroom (h) 0.0
+B03 depends on B05 headroom (h) -2.0
+B04 depends on B03 headroom (h) 0.0
+Counter({'success': 52, 'failure': 28})

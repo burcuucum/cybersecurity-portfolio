@@ -1,6 +1,12 @@
-# Cloud identity monitoring — Sentinel KQL exercise
+# Cloud identity monitoring with KQL
 
-**[Open the expanded case study with new evidence and deliverables](case-study/README.md)**
+I tested seven synthetic sign-in scenarios in Azure Data Explorer. All seven matched the expected counts. The original three SigninLogs queries below remain drafts.
+
+![Cropped Azure Data Explorer grid showing the seven results](../cloud/adx-results.jpg)
+
+[View the query and results](../cloud/README.md) · [Review the detection logic](case-study/README.md)
+
+## Original offline checks
 
 ## Case study at a glance
 
@@ -12,7 +18,7 @@
 
 ![Cloud Identity Monitoring — results from the offline exercise](evidence/results-dashboard.png)
 
-*The dashboard shows expected results calculated in Python. No live Azure or Microsoft Sentinel query execution is claimed.*
+*The dashboard shows expected results calculated in Python. These three checks were run offline.*
 
 [View the actual local execution log](evidence/execution.txt)
 
@@ -39,7 +45,7 @@ python offline_check.py
 
 The [fixture](data/signins.csv) is synthetic. The Python reference calculation passes three assertions and produces [expected results](reports/expected-results.json) for a fixed ten-minute window ending at 12:10 UTC on 1 December 2026.
 
-**Important:** the KQL files are draft queries, not tested in a live Azure tenant. The independent Python check tests the intended logic, not KQL syntax or runtime execution.
+The three queries linked above still need testing against the SigninLogs schema. The separate Azure Data Explorer test used an inline table. I did not use Microsoft Sentinel.
 
 ## Next steps in an authorised workspace
 

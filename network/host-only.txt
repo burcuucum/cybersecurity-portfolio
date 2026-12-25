@@ -1,0 +1,12 @@
+Observed 2026-12-24T12:25:43Z
+Backend QEMU
+System.CPUCount 4
+System.MemorySize 4096
+Network.0.Mode Host
+Network.0.IsolateFromHost false
+Adapters 1 Forwarding rules 0
+	state = running
+PLUGIN_SET = "202611242134";
+PLUGIN_FEED = "HomeFeed (Non-commercial use only)";
+UTM 5.0.9
+Wireshark 5.0.1

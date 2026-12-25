@@ -1,10 +1,16 @@
-# OT cyber risk and business continuity: food packaging case
+# Recovery planning for a food packaging line
 
-This fictional site depends on packaging controls, HMI visibility, batch scheduling, supplier maintenance and quality traceability. The assessment uses risk-based zones and conduits to connect technical decisions to production continuity and safe recovery. It uses no employer information.
+I used Python and Excel to trace the dependencies between six services and compare their recovery targets. The exercise considers when a restart decision would need more evidence.
+
+The controller baseline has a two-hour recovery target, but the store it depends on has four hours. [See the recovery sequence and test assumptions](../../assurance/README.md).
+
+![Current and projected counts for ten OT scenarios](../../assurance/manufacturing-ot-risk.svg)
+
+Darker cells contain more risks. The right panel models the proposed actions. No industrial equipment was tested.
 
 ![Risk and downtime exercise results](evidence/results.png)
 
-**Outcome:** 10 in-scope assets, 7 conceptual zones (including separate safety governance), 6 proposed conduits, 10 risk scenarios and 6 BIA service objectives. Two current risks are critical: ransomware movement through a boundary and compromised supplier access. The tabletop decision logic stays on hold at three injects and permits only a proposed restart at the final fictional gate. No physical restart or plant test was performed.
+I mapped ten assets to seven proposed zones and reviewed six connections. Two risks scored as critical in this scenario, one involving ransomware crossing a boundary and one involving supplier access. The first three tabletop decisions kept production on hold. The final decision was a proposed restart only.
 
 ## Review
 
