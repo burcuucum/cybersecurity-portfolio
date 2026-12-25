@@ -1,5 +1,7 @@
 # Triaging sign-in alerts in a local lab
 
+[Ubuntu SSH session analysis](../../monitoring/ssh/README.md) · I traced a real sign-in across two process IDs and checked whether a logout error left the session open.
+
 I wanted to see which failed sign-ins warranted investigation. I sent HTTP requests to a local Python service and used SQLite to compare the alerts with labelled test scenarios.
 
 [Follow the timeline and Ubuntu SSH check](../../monitoring/README.md). I used the application log to review the alerts below. In a separate test, matching the source port on the Mac and Ubuntu helped me distinguish a connection closing from a failed password attempt.

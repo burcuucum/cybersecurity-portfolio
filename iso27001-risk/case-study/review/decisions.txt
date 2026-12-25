@@ -1,0 +1,93 @@
+01|Set site access rules|Approved policy and review date
+01|Assign access decisions|Named deputies for account approvals
+07|Separate order entry from approval|Conflicting role report and invoice sample
+10|Make managers follow up missed training|Team completion review
+08|Route urgent incidents to the right authority|Validated escalation contacts
+06|Keep up with endpoint advisories|Advisory subscription and review record
+06|Select relevant threats for managed devices|Advisory linked to a patch ticket
+07|Check ERP project risks early|Project gate decision
+01|Identify directory assets and owners|Reconciled directory inventory
+06|Set boundaries for endpoint use|Acknowledgement from a device user
+04|Recover equipment when staff leave|Leaver checklist and asset receipt
+04|Distinguish payroll from routine data|Classification decision for payslips
+04|Mark restricted payroll exports|Redacted export showing its marking
+04|Protect payroll transfers|Approved transfer route and receipt
+01|Limit access by job role|Role matrix and exception list
+01|Track accounts through role changes|Joiner and leaver reconciliation
+01|Protect credential resets|Redacted helpdesk verification record
+04|Remove obsolete payroll permissions|Signed payroll entitlement review
+05|Manage vendor access risk|Support access assessment
+12|Agree supplier recovery duties|Signed recovery schedule
+12|Identify downstream processors|Supplier dependency map
+05|Review vendor sessions and changes|Session review and renewal decision
+12|S1 makes email recovery dependent on the cloud supplier|Service architecture and exit terms
+08|Prepare for missing incident records|Incident plan and rehearsal notes
+08|Decide which events need escalation|Triaged event and decision log
+08|Coordinate a response to lost logs|Incident ticket with timed actions
+08|Learn from investigation delays|Follow-up action and closure check
+08|Preserve original incident records|Evidence transfer record and digest
+09|Protect batch data during manual working|Controlled fallback form
+03|Recover services within agreed limits|Timed restore and integrity result
+12|Identify obligations affecting processors|Reviewed obligations register
+07|Check ERP usage rights|Licence reconciliation
+07|Preserve order approvals|Retained order and approval trail
+04|Limit exposure of payroll details|Data flow and retention review
+08|Challenge monitoring arrangements independently|Independent review report
+01|Check adherence to access rules|Sample of exceptions and decisions
+03|Make recovery repeatable|Versioned instructions and rehearsal
+04|Review suitability for payroll duties|Role screening criteria and completion record
+04|Explain duties before granting access|Acknowledged employment terms
+10|Recognise suspicious email|Training completion and follow-up
+04|Handle deliberate payroll misuse fairly|Approved procedure and escalation route
+01|Withdraw privileges after role changes|Transfer notice and account history
+05|Bind support staff to confidentiality|Signed vendor undertaking
+04|S2 takes sensitive payroll work into the home|Working arrangements and device rules
+10|Give staff a way to report suspect messages|Example report and response time
+11|Separate the server room from public areas|Site plan and boundary inspection
+11|Restrict server room entry|Badge list and visitor sample
+11|Secure equipment rooms after hours|Lock inspection and key register
+11|Detect unauthorised entry|Door alarm test
+11|Detect heat before servers stop|Temperature alert and response log
+11|Supervise maintenance inside the room|Work permit and escort record
+04|Prevent payroll exposure at desks|Walkthrough and screen lock settings
+11|Keep servers away from local hazards|Rack inspection and cooling layout
+06|S2 exposes the company laptop to loss off site|Loan register and off-site handling rules
+03|Control copies of recovery media|Media register and custody checks
+11|Maintain power and cooling|Load test and maintenance report
+11|Protect network cabling|Cable route inspection
+11|Manage maintenance downtime|Service record and return checks
+06|Remove data before reusing devices|Erasure record matched to asset
+06|Maintain staff device safeguards|Managed device coverage report
+01|Review administrator rights|Account approval and review dates
+04|Limit visibility of pay records|Role test using dummy records
+07|S3 repository changes can alter dispatch orders|Code ownership and repository permissions
+01|Require a second factor for administrators|Enrolment report and exception review
+02|Allow for peak scheduling demand|Capacity trend and peak test
+06|Detect malicious software on devices|Protection coverage and alert review
+06|Resolve overdue software fixes|Closure ticket and independent verification
+06|Keep device settings consistent|Baseline comparison and deviation record
+04|Remove expired payroll copies|Deletion record and retention decision
+04|Hide salary details in support extracts|Masked example and access test
+04|Prevent unintended exports|Transfer restriction test
+03|Recover data from protected copies|Restore timestamps and integrity check
+02|Reduce reliance on one scheduling service|Failover test and recovery timing
+08|Keep sufficient investigation history|Oldest retrievable event per source
+08|Review unusual activity|Alert sample and analyst decision
+08|Align timestamps across services|Clock source and measured drift
+01|Restrict powerful administration tools|Approved tools and usage log
+06|Limit software installation|Deployment approval and installed inventory
+05|Protect the support gateway|Reviewed gateway rules
+05|Specify support connectivity safeguards|Service terms and assurance check
+05|Separate support from production networks|Reviewed network diagram and access test
+10|Reduce exposure to harmful links|Web policy and benign test result
+04|Protect payroll data in transit and storage|Encryption settings and key ownership
+07|S3 releases can interrupt dispatch|Development scope and delivery process
+07|Define security needs for ERP purchases|Acceptance criteria in purchase file
+07|Review trust boundaries for ERP changes|Design review and data flow
+07|S3 must reject incomplete order data|Code inventory and review practice
+07|Test ERP changes before release|Acceptance test results
+?12|S4 confirms support but leaves development unconfirmed|Supplier statement of work
+07|Keep ERP testing away from live orders|Environment separation review
+07|Control changes to order processing|Approved change and rollback test
+07|Avoid copying real orders into tests|Test dataset provenance
+07|Protect live orders during assurance work|Agreed test window and stop criteria

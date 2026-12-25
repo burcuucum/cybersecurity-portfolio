@@ -1,0 +1,7 @@
+utc,pid,event
+2026-12-25T08:14:49+00:00,1653,Accepted password for [user] from [host] port 49554 ssh2
+2026-12-25T08:14:49+00:00,1653,pam_unix(sshd:session): session opened for user [user](uid=[id]) by [user](uid=0)
+2026-12-25T08:15:25+00:00,1653,syslogin_perform_logout: logout() returned an error
+2026-12-25T08:15:25+00:00,1716,Received disconnect from [host] port 49554:11: disconnected by user
+2026-12-25T08:15:25+00:00,1716,Disconnected from user [user] [host] port 49554
+2026-12-25T08:15:25+00:00,1653,pam_unix(sshd:session): session closed for user [user]

@@ -1,5 +1,7 @@
 # Which authentication events need a closer look?
 
+[Investigate a successful Ubuntu SSH sign-in](ssh/README.md) · Real journal records from 25 December, separate from the HTTP exercise below.
+
 I checked the SHA-256 digest of the original local application log against the assessment report before rebuilding the [UTC timeline](timeline.csv). The file contained 80 distinct events, including 28 failures. The timeline selects the 20 records from the three sources that triggered the original rule.
 
 | Events | Evidence | Triage |

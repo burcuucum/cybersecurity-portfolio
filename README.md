@@ -8,6 +8,7 @@ I hold CompTIA A+ and I’m studying for CySA+. I use a small home lab to practi
 
 | Investigation | What I found | Evidence |
 |---|---|---|
+| [Ubuntu SSH](monitoring/ssh/README.md) | I matched a 36-second session across two processes and investigated a logout error. | [Journal](monitoring/ssh/journal.txt) · [SSH settings](monitoring/ssh/follow-up.md) |
 | [Authentication monitoring](soc-auth-monitoring/case-study/README.md) | Three sources triggered alerts across 80 local HTTP requests. One was a benign retry. | [Timeline and SSH check](monitoring/README.md) |
 | [Cloud identity](cloud-identity-monitoring/case-study/README.md) | Seven synthetic cases in Azure Data Explorer matched the Python reference. | [KQL and results](cloud/README.md) |
 | [Incident response](incident-response/case-study/README.md) | A synthetic email and a five-frame capture linked a domain to a TCP connection. The frames contained no application data. | [TShark output](incident-response/case-study/evidence/tshark.csv) |
@@ -29,7 +30,7 @@ I checked the Ubuntu guest’s active address after two unsuccessful ping tests.
 
 | Case study | Decision | Working file |
 |---|---|---|
-| [ISO 27001 risk and audit exercise](iso27001-risk/case-study/README.md) | Keep a recovery risk open after a sample restore missed its target by 96 minutes. The initial applicability review covers 23 of 93 entries. | [Audit workbook](iso27001-risk/case-study/ISMS-Audit-Workbook.xlsx) |
+| [ISO 27001 risk and audit exercise](iso27001-risk/case-study/README.md) | Keep a recovery risk open after a sample restore missed its target by 96 minutes. [Review all 93 controls](iso27001-risk/case-study/review/README.md), including one open decision. | [Baseline workbook](iso27001-risk/case-study/ISMS-Audit-Workbook.xlsx) |
 | [Manufacturing OT continuity](manufacturing-ot-risk/case-study/README.md) | Challenge a two-hour controller recovery target when its configuration store has four hours to recover. | [OT workbook](manufacturing-ot-risk/case-study/OT-Risk-and-Continuity.xlsx) |
 
 [Compare recovery targets, evidence and dependencies](assurance/README.md). Both assessments use fictional records. The target ratings describe possible outcomes if the proposed controls work.

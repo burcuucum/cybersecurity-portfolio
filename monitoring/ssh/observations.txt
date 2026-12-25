@@ -1,0 +1,32 @@
+Ubuntu lab console | 25 December 2026 | read-only follow-up
+Selected lines transcribed from the console. Prompt, machine name and account omitted.
+
+$ /usr/sbin/sshd -V
+OpenSSH_10.2p1 Ubuntu-2ubuntu3.8, OpenSSL 3.5.5 27 Jan 2026
+
+$ /usr/sbin/sshd -T
+/etc/ssh/sshd_config.d/50-cloud-init.conf: Permission denied
+
+$ grep -i -e auth -e login -e include -e forwarding -e pam -e match /etc/ssh/sshd_config
+Include /etc/ssh/sshd_config.d/*.conf
+#PermitRootLogin prohibit-password
+#MaxAuthTries 6
+#PubkeyAuthentication yes
+#PasswordAuthentication yes
+KbdInteractiveAuthentication no
+UsePAM yes
+X11Forwarding yes
+
+$ ls -l /run/utmp /var/log/wtmp /etc/ssh/sshd_config.d/
+ls: cannot access '/run/utmp': No such file or directory
+-rw-rw-r-- 1 root utmp 3600 Dec 25 08:14 /var/log/wtmp
+/etc/ssh/sshd_config.d/:
+total 4
+-rw------- 1 root root 27 Dec 23 08:53 50-cloud-init.conf
+
+$ ls -ld /var/run /var/run/utmp
+ls: cannot access '/var/run/utmp': No such file or directory
+lrwxrwxrwx 1 root root 4 Aug 26 06:58 /var/run -> /run
+
+$ journalctl -b -t sshd-session -g syslogin --utc
+Dec 25 08:15:25 [guest] sshd-session[1653]: syslogin_perform_logout: logout() returned an error

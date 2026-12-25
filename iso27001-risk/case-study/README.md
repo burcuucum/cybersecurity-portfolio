@@ -10,12 +10,16 @@ Each cell counts risks with the same likelihood and impact. Target ratings are e
 
 ![Risk bands and working control coverage](evidence/results.png)
 
-Of the 12 risks, four were rated critical and seven high. Six checks raised nine exceptions. The projected ratings leave two high risks. The working Statement of Applicability (SoA) records initial reasoning for 23 entries. The remaining 70 are undecided and none has formal approval.
+Of the 12 risks, four were rated critical and seven high. Six checks raised nine exceptions. The projected ratings leave two high risks. The working Statement of Applicability (SoA) records initial reasoning for 23 entries. The original 70 undecided entries remain in the baseline for comparison. My [follow-up review](review/README.md) now covers all 93 references. I propose including 92 and have left outsourced development open. No decision has formal approval.
 
-## Working documents
+## Current review
+
+[Statement of Applicability](review/soa.md) · [Control gaps](review/gaps.md) · [Risk treatment plan](review/treatment.md) · [Scenario assumptions](review/scope-decisions.md)
+
+## Baseline documents
 - [Editable ISMS audit workbook](ISMS-Audit-Workbook.xlsx), including dashboard, risk register, actions, SoA, audit exceptions and assets.
 - [Scope and stakeholders](reports/isms-scope.md) · [Risk method and acceptance](reports/risk-method.md) · [Clause-level gap assessment](reports/gap-assessment.md)
-- [Risk register](data/risks.csv) · [Treatment register](data/treatments.csv) · [Working SoA](data/soa-working-register.csv)
+- [Risk register](data/risks.csv) · [Initial treatment register](data/treatments.csv) · [Initial SoA](data/soa-working-register.csv)
 - [Audit programme and criteria](reports/audit-programme.md) · [Findings and proposed corrective actions](reports/audit-findings.csv) · [Corrective action plan](reports/corrective-action-plan.csv) · [Risk acceptance log](reports/risk-acceptance-register.csv) · [Management review briefing](reports/management-review.md)
 
 ![Actual workbook rendering: summary](evidence/screenshots/dashboard.png)

@@ -1,4 +1,7 @@
 # Clause-level readiness review
+
+[Current assessment of all 93 controls](../review/gaps.md) · [Treatment plan](../review/treatment.md)
+
 This is a limited planning review against the structure of ISO/IEC 27001:2022. It does not reproduce requirements or represent conformance. The standard is licensed.
 
 | Clause theme | Scenario state | Gap / action |

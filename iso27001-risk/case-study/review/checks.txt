@@ -1,0 +1,93 @@
+Policy review date unknown|Ask the site director to approve the access rules and set a review date
+Approval cover unclear|Nominate a deputy and test an absence scenario
+Conflicting order permissions unchecked|Compare one invoice with its creator and approver
+TR03 remains incomplete|Ask the operations manager to follow up and confirm completion
+External escalation route untested|Walk through an incident with the duty manager
+No advisory contact confirmed|Check a relevant industry bulletin against the device inventory
+Threat selection criteria unclear|Trace one advisory to a documented priority decision
+No security gate demonstrated|Review the last ERP project decision before release
+Directory inventory not reconciled|Compare the directory export with named service owners
+Device use rules unconfirmed|Check a starter’s acknowledgement against the current policy
+Returns cannot be traced|Match a leaver to a device serial number and return receipt
+Payroll classification unknown|Classify a sample payslip and agree who may receive it
+Marking consistency unknown|Inspect a redacted export and its printed copy
+Transfer approval unclear|Trace one payroll transfer to an authorised recipient
+U02 has elevated rights but approval is unclear|Compare administrator duties with granted rights
+Account closure process untested|Trace a leaver from HR notice to account removal
+Reset checks unknown|Review a redacted recovery ticket for identity checks
+U03 has no linked role approval in the sample|Reconcile payroll access with current duties
+U04 remained active after expiry|Agree who withdraws supplier access at contract end
+No recovery commitment supplied|Compare the service schedule with the site recovery target
+Subcontractor visibility unclear|Map processing dependencies and their notification duties
+U04 was active 12 days after expiry|Withdraw expired access and verify the next renewal
+S1 gives no exit assurance|Test mailbox export and agree deletion responsibilities
+Missing logs could delay triage|Rehearse a case with an unavailable archive
+Severity decisions untested|Have two analysts classify the same sample event
+Response handover untested|Time a handover between shifts during the exercise
+Lessons may remain unassigned|Follow one exercise action to independent verification
+Custody trail unavailable|Record a sample transfer and verify its digest
+Manual records may diverge|Reconcile a paper batch record after a simulated outage
+BK01 missed the target by 96 minutes|Time each recovery stage and repeat the four-hour test
+Applicable obligations unconfirmed|Review processor commitments with the contract owner
+Entitlement count unverified|Compare deployed ERP seats with purchased rights
+Order approval history untested|Retrieve an approval for a sampled order
+Payroll retention basis unclear|Map payroll copies to approved retention periods
+Independent challenge missing|Appoint a reviewer outside the monitoring team
+No periodic compliance sample|Check a selection of exceptions against the access policy
+Recovery instructions untested|Ask a second operator to follow the runbook
+Screening criteria unknown|Confirm role-specific checks with HR without collecting personal files
+Staff duties unverified|Check a redacted starter pack for accepted responsibilities
+TR03 lacks completion|Arrange catch-up training and verify attendance
+Escalation criteria unclear|Review a hypothetical disclosure with HR
+Role transfers untested|Compare previous and new rights after a transfer
+Vendor confidentiality terms unseen|Verify the terms cover support personnel before access
+S2 gives no home working safeguards|Check screen privacy and the approved payroll access route
+Reporting route untested|Send a benign exercise report and check acknowledgement
+Room boundary unknown|Walk the route from reception to the server room
+Visitor access unverified|Reconcile one visit with an approved escort
+Key ownership unknown|Reconcile issued keys with the current duty list
+Door alarm response untested|Observe a scheduled alarm test and time escalation
+Heat escalation untested|Review an alarm exercise with the duty engineer
+Engineer supervision unclear|Trace a maintenance visit to its permit
+Printed payslip exposure unchecked|Review print collection during a payroll cycle
+Cooling layout unverified|Inspect rack clearance and airflow records
+S2 gives no custody history|Match each loan to an asset tag and return date
+Backup media handling unverified|Reconcile a recovery copy with its custody record
+Power resilience unconfirmed|Review the last planned load test and exceptions
+Cable exposure unknown|Inspect accessible cable runs for damage risks
+Return to service unchecked|Sample a service ticket for post-maintenance checks
+Erasure evidence unavailable|Trace a retired device to a verified erasure record
+Fleet coverage unknown|Compare active devices against the management console
+U02 review age exceeds 90 days|Reauthorise necessary rights and remove excess privileges
+Payroll visibility untested|Check restricted fields with a dummy non-payroll role
+S3 gives no repository access list|Review write access and remove stale contributors
+U02 has no second factor|Require MFA and verify enrolment for all privileged accounts
+Peak demand untested|Compare peak dispatch volumes with available capacity
+Endpoint protection coverage unclear|Reconcile reporting devices with the asset list
+P01 exceeds its deadline by ten days|Resolve the overdue item and verify closure independently
+No deviation sample supplied|Compare an endpoint with its approved build
+Expired extracts unaccounted for|Review deletion records for an expired payroll cycle
+Masking untested|Check a dummy export for visible salary fields
+Unauthorised transfer controls untested|Use a dummy payroll file to check transfer restrictions
+BK03 lacks verified integrity|Repeat the restore and reconcile all sample batches
+Alternate scheduling route untested|Exercise the fallback and time the return to service
+L01 holds only 30 of 90 days|Restore coverage and retrieve a record at the required age
+L03 retrieval has no test result|Retrieve a sample event and trace its alert review
+Clock drift unknown|Compare two source timestamps with a trusted time reference
+Utility access unverified|Review elevated tool use against approved duties
+Installation rights unclear|Match a recent installation with approval
+Gateway rules unverified|Review permitted support routes against current need
+Supplier network duties unclear|Confirm incident and availability commitments
+Production boundary unverified|Compare the support route with the approved network diagram
+Filtering coverage unknown|Review policy outcomes using a benign test page
+Payroll key responsibilities unclear|Confirm storage and transfer protections with the data owner
+S3 gives no release process|Trace the exporter from request through testing to release
+ERP purchase requirements unseen|Check security criteria in a purchase decision
+Trust boundaries undocumented|Map how the exporter passes order data to dispatch
+S3 gives no review record|Review input handling and error paths with the maintainer
+Acceptance coverage unclear|Test malformed orders and reconcile expected outcomes
+S4 leaves supplier authorship unresolved|Obtain the work order and identify who builds extensions
+Environment separation untested|Check test credentials cannot update live orders
+No change tickets supplied|Sample three approvals and rollback tests
+Live order data use unclear|Confirm a test dataset contains fictional orders
+Test interruption risk unknown|Agree a test window and stop conditions with dispatch
