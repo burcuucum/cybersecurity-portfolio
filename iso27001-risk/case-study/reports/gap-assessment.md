@@ -14,4 +14,4 @@ This is a limited planning review against the structure of ISO/IEC 27001:2022. I
 | 9 Performance evaluation | Exercise only | Independent audit programme, indicators and actual management review |
 | 10 Improvement | Exercise only | Investigate root cause and independently verify corrective actions |
 
-Reference: [ISO/IEC 27001:2022](https://www.iso.org/standard/27001), [Amendment 1:2024](https://www.iso.org/standard/88435.html). Ancillary BSI mapping reference: [2022 transition webinar](https://www.bsigroup.com/globalassets/localfiles/en-th/webinars/webinar-iso27001-2022-transition--october-2022-r1.pdf). Check identifiers and interpretations against the licensed standard.
+Reference: [ISO/IEC 27001:2022](https://www.iso.org/standard/27001), [Amendment 1:2024](https://www.iso.org/standard/88435.html). Check identifiers and interpretations against the licensed standard.
