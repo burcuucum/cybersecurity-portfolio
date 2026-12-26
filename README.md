@@ -4,6 +4,12 @@ I hold CompTIA A+ and I’m studying for CySA+. I use a small home lab to practi
 
 [Lab evidence](#lab-evidence) · [Risk and recovery](#risk-and-recovery) · [Reproduce the work](#reproduce-the-work)
 
+## Featured investigation · Nessus on Ubuntu
+
+I tested whether I could block ICMP timestamp replies without losing ping or SSH access. After a reboot, Nessus no longer reported the original Medium finding. The firewall counted three dropped requests. I also checked what the counters could tell me about the source.
+
+[Before and after screenshots](vulnerability-management/nessus/README.md#scan-comparison) · [Executive summary](vulnerability-management/nessus/Executive-Summary.pdf) · [Change and rollback](vulnerability-management/nessus/Change-Record.md)
+
 ## Lab evidence
 
 | Investigation | What I found | Evidence |
@@ -45,4 +51,4 @@ python3 -m unittest discover -s tests -v
 
 [GitHub Actions](https://github.com/burcuucum/cybersecurity-portfolio/actions/workflows/verify.yml) · [Earlier local test record](VERIFICATION.md)
 
-The [case study brief](Cybersecurity-Case-Studies.pdf) and [foundation exercises](Cybersecurity-Portfolio.pdf) are earlier PDF snapshots. They predate the live ICMP capture, SSH journal check and Azure test. I have not deployed a Sentinel rule, run a Nessus assessment or completed an ISO conformity audit.
+The [case study brief](Cybersecurity-Case-Studies.pdf) and [foundation exercises](Cybersecurity-Portfolio.pdf) are earlier PDF snapshots. They predate the live ICMP capture, SSH journal check and Azure test. The PDFs also predate the Nessus baseline. I have not deployed a Sentinel rule or completed an ISO conformity audit.
